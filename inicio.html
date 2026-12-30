@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brujxs Collective · Colectivo de DJs en Cuernavaca</title>
+<meta name="description" content="Colectivo de DJs de Cuernavaca, Morelos. Fiestas de techno, tech house y psytrance, raves en el bosque y booking de DJs en Morelos y CDMX.">
+<meta property="og:site_name" content="Brujxs Collective">
+<meta property="og:title" content="Brujxs Collective · Colectivo de DJs en Cuernavaca">
+<meta property="og:description" content="Colectivo de DJs de Cuernavaca, Morelos. Fiestas de techno, tech house y psytrance, raves en el bosque y booking de DJs en Morelos y CDMX.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://brujxs.netlify.app/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"PerformingGroup",
+"name":"Brujxs Collective",
+"description":"Brujxs Collective es un colectivo de DJs y organizador de eventos de música electrónica en Cuernavaca, Morelos. Lo integran talentos de la escena local y organiza fiestas, raves y eventos privados.",
+"genre":["Techno","Tech House","Psytrance"],
+"areaServed":["Cuernavaca","Morelos","Ciudad de México"],
+"url":"https://brujxs.netlify.app/",
+"sameAs":["https://www.instagram.com/brujxsc/","https://www.mixcloud.com/josearkaos/"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MusicEvent",
+"name":"Electronic Woods",
+"description":"Electronic Woods es una fiesta de música electrónica de Brujxs Collective: rave en el bosque cerca de Cuernavaca, Morelos, del atardecer al amanecer, con dos escenarios, fuego ritual, performers y arte UV. La ubicación exacta se comparte con el boleto.",
+"startDate":"2027-02-20T17:00:00-06:00",
+"endDate":"2027-02-21T12:00:00-06:00",
+"eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
+"eventStatus":"https://schema.org/EventScheduled",
+"location":{"@type":"Place","name":"Bosque — ubicación con boleto","address":{"@type":"PostalAddress","addressLocality":"Cuernavaca","addressRegion":"Morelos","addressCountry":"MX"}},
+"organizer":{"@type":"PerformingGroup","name":"Brujxs Collective","url":"https://brujxs.netlify.app/"},
+"performer":{"@type":"PerformingGroup","name":"Brujxs Collective"},
+"offers":[{"@type":"Offer","name":"Preventa","price":"150","priceCurrency":"MXN","availability":"https://schema.org/InStock","url":"https://brujxs.netlify.app/boletos.html"},
+{"@type":"Offer","name":"Puerta","price":"200","priceCurrency":"MXN","availability":"https://schema.org/InStock","url":"https://brujxs.netlify.app/boletos.html"}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>
+document.documentElement.lang = localStorage.getItem('bx-lang') || 'es';
+function bxToggle() {
+  var n = document.documentElement.lang === 'es' ? 'en' : 'es';
+  document.documentElement.lang = n;
+  try { localStorage.setItem('bx-lang', n); } catch (e) {}
+}
+</script>
+</head>
+<body>
+<nav class="tabs">
+  <div class="brand-col">
+    <a class="brand" href="inicio.html" aria-label="Brujxs Collective"><img src="logo.png" alt=""></a>
+    <button class="lang-btn nav-lang" onclick="bxToggle()" aria-label="Switch language">ES / EN</button>
+  </div>
+  <a href="inicio.html" aria-current="page"><span class="es">Inicio</span><span class="en">Home</span></a><a href="rituales.html"><span class="es">Rituales</span><span class="en">Rituals</span></a><a href="manifiesto.html"><span class="es">Manifiesto</span><span class="en">Manifesto</span></a><a href="manada.html"><span class="es">El equipo</span><span class="en">The team</span></a><a href="radio.html"><span class="es">Radio</span><span class="en">Radio</span></a><a href="merch.html"><span class="es">Merch</span><span class="en">Merch</span></a><a href="boletos.html"><span class="es">Boletos</span><span class="en">Tickets</span></a>
+</nav>
+<svg width="0" height="0" aria-hidden="true"><defs>
+  <radialGradient id="moon" cx="38%" cy="35%">
+    <stop offset="0%" stop-color="#ffffff"/><stop offset="55%" stop-color="#e8e6f5"/><stop offset="100%" stop-color="#b9b0e0"/>
+  </radialGradient>
+  <radialGradient id="moonshade" cx="30%" cy="28%">
+    <stop offset="62%" stop-color="#1d0e2c" stop-opacity="0"/><stop offset="100%" stop-color="#1d0e2c" stop-opacity=".30"/>
+  </radialGradient>
+  <radialGradient id="fireglow" cx="50%" cy="60%">
+    <stop offset="0%" stop-color="#e24d8b" stop-opacity=".5"/><stop offset="45%" stop-color="#9887ef" stop-opacity=".22"/><stop offset="100%" stop-color="#9887ef" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="sun" cx="50%" cy="100%">
+    <stop offset="0%" stop-color="#ffe9c4"/><stop offset="60%" stop-color="#f5a35c"/><stop offset="100%" stop-color="#d9754a" stop-opacity="0"/>
+  </radialGradient>
+</defs></svg>
+<header class="hero">
+  <img class="hero-bg" src="woods-pano.jpg" alt="" aria-hidden="true">
+  <svg class="sky" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <g fill="#efeff4">
+      <circle class="st" cx="120" cy="90" r="1.4"/><circle class="st" style="animation-delay:1s" cx="310" cy="150" r="1"/>
+      <circle class="st" style="animation-delay:2s" cx="520" cy="70" r="1.6"/><circle class="st" style="animation-delay:.5s" cx="700" cy="180" r="1"/>
+      <circle class="st" style="animation-delay:1.6s" cx="860" cy="60" r="1.3"/><circle class="st" style="animation-delay:2.4s" cx="240" cy="260" r="1"/>
+      <circle class="st" style="animation-delay:.9s" cx="430" cy="310" r="1.2"/><circle class="st" style="animation-delay:3s" cx="640" cy="280" r="1"/>
+      <circle class="st" style="animation-delay:1.3s" cx="90" cy="420" r="1.1"/><circle class="st" style="animation-delay:2.8s" cx="380" cy="470" r="1"/>
+      <circle class="st" style="animation-delay:.2s" cx="960" cy="320" r="1.2"/><circle class="st" style="animation-delay:1.9s" cx="1350" cy="110" r="1.4"/>
+      <circle class="st" style="animation-delay:2.2s" cx="1180" cy="90" r="1"/><circle class="st" style="animation-delay:.7s" cx="1400" cy="330" r="1"/>
+      <circle class="st" style="animation-delay:1.1s" cx="1060" cy="150" r="1.1"/><circle class="st" style="animation-delay:3.4s" cx="780" cy="90" r="1"/>
+      <circle class="st" style="animation-delay:2.6s" cx="170" cy="180" r="1"/><circle class="st" style="animation-delay:.4s" cx="1240" cy="260" r="1.2"/>
+    </g>
+    <g class="moong" transform="translate(1080,250)">
+      <circle r="185" fill="#efeff4" opacity=".035"/>
+      <circle r="148" fill="#efeff4" opacity=".05"/>
+      <circle r="115" fill="#c9bcff" opacity=".09"/>
+      <circle r="90" fill="url(#moon)"/>
+      <!-- cráteres -->
+      <g fill="#b9b0e0" opacity=".5">
+        <circle cx="-32" cy="-16" r="12"/>
+        <circle cx="16" cy="-40" r="7"/>
+        <circle cx="36" cy="12" r="14"/>
+        <circle cx="-6" cy="38" r="8"/>
+        <circle cx="-48" cy="24" r="5"/>
+        <circle cx="54" cy="-22" r="4"/>
+        <circle cx="8" cy="4" r="5" opacity=".7"/>
+      </g>
+      <!-- sombra suave del borde -->
+      <circle r="90" fill="url(#moonshade)"/>
+      <!-- anillo-sigilo fino -->
+      <circle r="106" fill="none" stroke="#efeff4" stroke-width="1" opacity=".3"/>
+      <line x1="0" y1="-118" x2="0" y2="-96" stroke="#efeff4" stroke-width="1.4" opacity=".5"/>
+      <circle cy="-107" r="2" fill="#efeff4" opacity=".6"/>
+      <g class="witch" fill="#0d0820" stroke="#0d0820" transform="translate(-34,-6) scale(1.15)">
+        <line x1="-38" y1="16" x2="40" y2="-4" stroke-width="3" stroke-linecap="round"/>
+        <line x1="-38" y1="16" x2="-52" y2="8" stroke-width="2"/>
+        <line x1="-38" y1="16" x2="-54" y2="16" stroke-width="2"/>
+        <line x1="-38" y1="16" x2="-52" y2="24" stroke-width="2"/>
+        <path d="M-10 12 Q-18 2 -8 -10 Q0 -16 6 -12 Q2 -4 4 2 Q14 -2 26 2 Q14 8 4 8 Q-2 12 -10 12 Z" stroke="none"/>
+        <circle cx="9" cy="-16" r="4.5" stroke="none"/>
+        <path d="M2 -18 L18 -22 L10 -34 Z" stroke="none"/>
+        <line x1="0" y1="-17" x2="20" y2="-21" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </g>
+    <ellipse cx="400" cy="760" rx="480" ry="60" fill="#9887ef" opacity=".06"/>
+    <ellipse cx="1000" cy="800" rx="520" ry="70" fill="#338ced" opacity=".05"/>
+    <path d="M0 900 L0 780 L40 700 L80 780 L110 720 L150 790 L190 690 L230 785 L270 730 L300 790 L340 680 L385 785 L420 735 L455 790 L500 700 L545 788 L580 740 L615 790 L660 695 L705 786 L740 730 L775 790 L820 685 L865 786 L900 738 L935 790 L980 700 L1025 788 L1060 735 L1095 790 L1140 690 L1185 786 L1220 730 L1255 790 L1300 695 L1345 788 L1380 740 L1440 780 L1440 900 Z" fill="#120b26" opacity=".85"/>
+    <path d="M0 900 L0 840 L60 740 L120 845 L170 770 L220 850 L280 735 L340 848 L395 780 L450 852 L510 745 L570 850 L625 785 L680 853 L740 740 L800 850 L855 780 L910 852 L970 748 L1030 851 L1085 782 L1140 853 L1200 742 L1260 850 L1315 785 L1370 852 L1440 800 L1440 900 Z" fill="#0a0618"/>
+  </svg>
+  <canvas id="aq" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <p class="kicker"><span class="es">Colectivo de DJs y música electrónica — Cuernavaca · Tepoztlán · México</span><span class="en">DJ collective & electronic music — Cuernavaca · Tepoztlán · Mexico</span></p>
+    <h1 class="logo-h"><img src="logo.png" alt="BRUJXS COLLECTIVE" width="2170" height="725"></h1>
+    <p class="tagline">Rituals for a new generation</p>
+    <div class="next-strip">
+      <span class="lbl"><span class="es">Próximo ritual</span><span class="en">Next ritual</span></span>
+      <span class="ev"><b>Electronic Woods</b> — <span class="es">20 feb · en el bosque</span><span class="en">Feb 20 · in the forest</span></span>
+      <a href="boletos.html"><span class="es">Boletos</span><span class="en">Tickets</span></a>
+    </div>
+  </div>
+</header>
+
+<section id="vision">
+  <div class="in">
+    <h2><span class="es">El aquelarre</span><span class="en">The coven</span></h2>
+    <p class="lead"><span class="es">Somos un colectivo independiente de DJs y eventos de música electrónica: dancers y artistas visuales del norte de Morelos. Sin patrocinios, sin marcas: cada ritual se levanta con las manos del equipo, del atardecer al amanecer, y la pista cuida a la pista.</span><span class="en">We are an independent collective of DJs, dancers and visual artists from northern Morelos, Mexico. No sponsors, no brands: every ritual is raised by the team's own hands, from sunset to sunrise, and the dancefloor takes care of the dancefloor.</span></p>
+    <p class="mantra"><span class="es">Manada · Fuego · Bosque · Música · Presencia</span><span class="en">Pack · Fire · Forest · Music · Presence</span></p>
+  </div>
+</section>
+
+<section id="doors" style="padding-top:0">
+  <div class="in">
+    <div class="doors">
+      <a class="door" href="manifiesto.html"><b><span class="es">Manifiesto</span><span class="en">Manifesto</span></b><span><span class="es">Metas, visión y el Decreto del Bosque</span><span class="en">Goals, vision & the Forest Decree</span></span></a>
+      <a class="door" href="manada.html"><b><span class="es">El equipo</span><span class="en">The team</span></b><span><span class="es">DJs, performers y quién hace qué</span><span class="en">DJs, performers & who does what</span></span></a>
+      <a class="door" href="rituales.html"><b><span class="es">Rituales</span><span class="en">Rituals</span></b><span><span class="es">Las fiestas: pasadas y por venir, con archivo visual</span><span class="en">The parties: past & upcoming, with photo archive</span></span></a>
+      <a class="door" href="merch.html"><b>Merch</b><span><span class="es">La Brujxs Collection — ropa para almas libres</span><span class="en">The Brujxs Collection — clothing for free souls</span></span></a>
+      <a class="door" href="boletos.html"><b><span class="es">Boletos</span><span class="en">Tickets</span></b><span>Electronic Woods — <span class="es">20 feb</span><span class="en">Feb 20</span></span></a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  var c = document.getElementById('aq');
+  if (!c || !c.getContext) return;
+  var x = c.getContext('2d'), W = 0, H = 0, raf = 0;
+  var rm = window.matchMedia ? matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+
+  function size() {
+    var dpr = Math.min(2, window.devicePixelRatio || 1);
+    W = c.clientWidth; H = c.clientHeight;
+    c.width = W * dpr; c.height = H * dpr;
+    x.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  size(); addEventListener('resize', function () { size(); if (rm.matches) frame(4200); });
+
+  var N = 9, dancers = [], sparks = [], i;
+  for (i = 0; i < N; i++) dancers.push({
+    a: (i / N) * Math.PI * 2 + Math.random() * 0.4,
+    ph: Math.random() * 6.28,
+    r0: 0.92 + Math.random() * 0.3,
+    sw: (Math.random() < 0.5 ? -1 : 1) * (0.25 + Math.random() * 0.35)
+  });
+  for (i = 0; i < 16; i++) sparks.push({ seed: Math.random() * 10, sp: 0.5 + Math.random() * 0.9, col: ['#e24d8b', '#9887ef', '#ffe3c2'][i % 3] });
+
+  function scene() {
+    var s = Math.max(0.5, Math.min(1.15, W / 1440));
+    return { s: s, fx: W * 0.72, fy: H * 0.84, rx: 150 * s, ry: 36 * s };
+  }
+
+  function flame(S, t, w, h, col, alpha, ph) {
+    var k = 1 + 0.09 * Math.sin(t * 7 + ph) + 0.05 * Math.sin(t * 13 + ph * 2);
+    var sk = 0.12 * Math.sin(t * 5 + ph);
+    x.save(); x.translate(S.fx, S.fy); x.transform(1, 0, sk, 1, 0, 0); x.scale(1, k);
+    x.globalAlpha = alpha; x.fillStyle = col; x.beginPath();
+    x.moveTo(0, 0);
+    x.bezierCurveTo(-w, -h * 0.28, -w * 0.55, -h * 0.62, 0, -h);
+    x.bezierCurveTo(w * 0.55, -h * 0.62, w, -h * 0.28, 0, 0);
+    x.fill(); x.restore(); x.globalAlpha = 1;
+  }
+
+  function drawDancer(d, S, t) {
+    var ang = d.a + Math.sin(t * d.sw) * 0.35;
+    var px = S.fx + Math.cos(ang) * S.rx * d.r0;
+    var py = S.fy + Math.sin(ang) * S.ry * d.r0;
+    var depth = (Math.sin(ang) + 1) / 2;
+    var sc = S.s * (0.72 + 0.5 * depth);
+    var bob = Math.sin(t * 2.1 + d.ph) * 3 * sc;
+    var arm = Math.sin(t * 2.1 + d.ph);
+    var step = Math.sin(t * 2.1 + d.ph + 1.3) * 3;
+    x.save(); x.translate(px, py + bob); x.scale(sc, sc);
+    x.strokeStyle = x.fillStyle = '#07040f'; x.lineCap = 'round';
+    x.lineWidth = 3;
+    x.beginPath(); x.moveTo(0, -14); x.lineTo(-4 + step * 0.5, 0); x.moveTo(0, -14); x.lineTo(4 + step * 0.5, 0); x.stroke();
+    x.lineWidth = 6;
+    x.beginPath(); x.moveTo(0, -13); x.lineTo(0, -26); x.stroke();
+    x.lineWidth = 2.6;
+    x.beginPath(); x.moveTo(0, -23); x.quadraticCurveTo(-8, -27, -11, -33 - arm * 5); x.stroke();
+    x.beginPath(); x.moveTo(0, -23); x.quadraticCurveTo(8, -27, 11, -33 + arm * 5); x.stroke();
+    x.beginPath(); x.arc(0, -31.5, 4.4, 0, 6.3); x.fill();
+    x.restore();
+    return Math.sin(ang);
+  }
+
+  function frame(now) {
+    var t = now / 1000, S = scene(), j;
+    x.clearRect(0, 0, W, H);
+
+    var g = x.createRadialGradient(S.fx, S.fy - 22 * S.s, 0, S.fx, S.fy - 22 * S.s, 240 * S.s);
+    g.addColorStop(0, 'rgba(226,77,139,0.30)');
+    g.addColorStop(0.45, 'rgba(152,135,239,0.15)');
+    g.addColorStop(1, 'rgba(152,135,239,0)');
+    x.fillStyle = g;
+    x.beginPath(); x.ellipse(S.fx, S.fy - 16 * S.s, 250 * S.s, 155 * S.s, 0, 0, 6.3); x.fill();
+
+    var order = dancers.map(function (d) {
+      return { d: d, z: Math.sin(d.a + Math.sin(t * d.sw) * 0.35) };
+    }).sort(function (a, b) { return a.z - b.z; });
+
+    for (j = 0; j < order.length; j++) if (order[j].z < 0) drawDancer(order[j].d, S, t);
+
+    flame(S, t, 34 * S.s, 96 * S.s, '#9887ef', 0.5, 0);
+    flame(S, t, 22 * S.s, 70 * S.s, '#e24d8b', 0.8, 2);
+    flame(S, t, 11 * S.s, 42 * S.s, '#ffe3c2', 1, 4);
+
+    x.strokeStyle = '#0a0618'; x.lineWidth = 6 * S.s; x.lineCap = 'round';
+    x.beginPath(); x.moveTo(S.fx - 26 * S.s, S.fy + 2 * S.s); x.lineTo(S.fx + 18 * S.s, S.fy + 8 * S.s); x.stroke();
+    x.beginPath(); x.moveTo(S.fx - 18 * S.s, S.fy + 8 * S.s); x.lineTo(S.fx + 26 * S.s, S.fy + 2 * S.s); x.stroke();
+
+    for (j = 0; j < sparks.length; j++) {
+      var p = sparks[j];
+      var life = (t * 0.14 * p.sp + p.seed) % 1;
+      var sy = S.fy - 30 * S.s - life * 170 * S.s;
+      var sx = S.fx + Math.sin(life * 9 + p.seed * 7) * 16 * S.s;
+      x.globalAlpha = Math.max(0, 0.9 * (1 - life));
+      x.fillStyle = p.col;
+      x.beginPath(); x.arc(sx, sy, 1.7 * S.s * (1 - life * 0.5) + 0.4, 0, 6.3); x.fill();
+    }
+    x.globalAlpha = 1;
+
+    for (j = 0; j < order.length; j++) if (order[j].z >= 0) drawDancer(order[j].d, S, t);
+
+    if (!rm.matches) raf = requestAnimationFrame(frame);
+  }
+
+  function go() {
+    cancelAnimationFrame(raf);
+    if (rm.matches) frame(4200);
+    else raf = requestAnimationFrame(frame);
+  }
+  if (rm.addEventListener) rm.addEventListener('change', go);
+  go();
+})();
+</script>
+<footer>
+  <svg class="dawn" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="720" cy="300" r="190" fill="url(#sun)"/>
+    <path d="M0 300 L0 250 L50 190 L100 252 L145 210 L190 254 L245 185 L300 252 L350 215 L400 255 L455 190 L510 253 L560 214 L610 255 L665 188 L720 252 L775 212 L830 254 L885 186 L940 252 L990 215 L1040 255 L1095 190 L1150 253 L1200 212 L1250 254 L1305 188 L1360 250 L1440 230 L1440 300 Z" fill="#3a1a28" opacity=".85"/>
+    <text x="720" y="120" text-anchor="middle" fill="#3a1a28" font-family="Michroma" font-size="13" letter-spacing="6">EL FUEGO SE APAGA AL AMANECER</text>
+  </svg>
+  <div style="background:#d98a55">
+    <div class="foot-in">
+      <a class="ig" href="https://www.instagram.com/brujxsc/">@brujxsc</a>
+      <p><span class="es">Brujxs Collective — colectivo independiente, sin patrocinios. Boletos e info únicamente por nuestro Instagram oficial.</span><span class="en">Brujxs Collective — independent collective, no sponsors. Tickets and info only through our official Instagram.</span></p>
+    </div>
+  </div>
+</footer>
+<script id="bx-pjax">
+(function () {
+  if (window === window.top) {
+    var pg = location.pathname.split("/").pop() || "inicio.html";
+    location.replace("index.html?p=" + encodeURIComponent(pg) + location.hash);
+    return;
+  }
+  function runScripts(root) {
+    (root.tagName === "SCRIPT" ? [root] : Array.from(root.querySelectorAll ? root.querySelectorAll("script") : [])).forEach(function (old) {
+      if (old.id === "bx-pjax") { old.remove(); return; }
+      var s = document.createElement("script");
+      if (old.src) { s.src = old.src; } else { s.textContent = "(function(){\n" + old.textContent + "\n})();"; }
+      old.replaceWith(s);
+    });
+  }
+  function swapTo(html, url, push) {
+    var doc = new DOMParser().parseFromString(html, "text/html");
+    document.title = doc.title;
+    var dock = document.querySelector(".mix-dock");
+    var incoming = doc.querySelector(".mix-dock"); if (incoming) incoming.remove();
+    Array.from(document.body.children).forEach(function (el) { if (el !== dock) el.remove(); });
+    var added = [];
+    Array.from(doc.body.children).forEach(function (el) {
+      var node = document.importNode(el, true);
+      document.body.insertBefore(node, dock);
+      added.push(node);
+    });
+    added.forEach(runScripts);
+    window.scrollTo(0, 0);
+    if (push) history.pushState({ bx: 1 }, "", url);
+  }
+  function load(url, push) {
+    fetch(url).then(function (r) { return r.ok ? r.text() : Promise.reject(); })
+      .then(function (html) { swapTo(html, url, push); })
+      .catch(function () { location.href = url; });
+  }
+  document.addEventListener("click", function (e) {
+    if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    var a = e.target.closest ? e.target.closest("a") : null;
+    if (!a || a.target || a.hasAttribute("download")) return;
+    var href = a.getAttribute("href") || "";
+    if (href.charAt(0) === "#") return;
+    if (a.hostname !== location.hostname) { a.target = "_blank"; a.rel = "noopener"; return; }
+    if (!/(\.html$|\/$)/.test(a.pathname)) return;
+    e.preventDefault();
+    load(a.href, true);
+  });
+  window.addEventListener("popstate", function () { load(location.href, false); });
+  history.replaceState({ bx: 1 }, "", location.href);
+})();
+
+  (function(){
+    if(window.__bxLb) return; window.__bxLb=true;
+    var ov=document.createElement('div'); ov.id='bx-lb';
+    ov.innerHTML='<img alt="">';
+    document.body.appendChild(ov);
+    var im=ov.querySelector('img');
+    document.addEventListener('click',function(e){
+      var img=e.target.closest('.ph img, .gal img');
+      if(img){ im.src=img.src; ov.classList.add('open'); document.body.style.overflow='hidden'; return; }
+      if(e.target===ov||e.target===im){ ov.classList.remove('open'); im.src=''; document.body.style.overflow=''; }
+    });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ ov.classList.remove('open'); document.body.style.overflow=''; } });
+  })();
+  (function(){
+    if(window.__bxMb) return; window.__bxMb=true;
+    var mb=document.createElement('div'); mb.id='bx-mb';
+    document.body.appendChild(mb);
+    function close(){ mb.classList.remove('open'); mb.innerHTML=''; document.body.style.overflow=''; }
+    document.addEventListener('click',function(e){
+      var mem=e.target.closest('.member');
+      if(mem && !e.target.closest('a')){
+        var pic=mem.querySelector('img.pic'), mi=mem.querySelector('.mi');
+        mb.innerHTML='<div class="mb-card">'+(pic?'<img src="'+pic.getAttribute('src')+'" alt="">':'')+(mi?mi.outerHTML:'')+'</div>';
+        mb.classList.add('open'); document.body.style.overflow='hidden';
+        return;
+      }
+      if(e.target===mb) close();
+    });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+  })();
+</script>
+</body>
+</html>

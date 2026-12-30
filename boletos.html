@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electronic Woods · Rave en el bosque cerca de CDMX</title>
+<meta name="description" content="Electronic Woods: fiesta de música electrónica de Brujxs Collective en el bosque, Cuernavaca, Morelos. Sábado 20 de febrero, del atardecer al amanecer. Preventa $150.">
+<meta property="og:site_name" content="Brujxs Collective">
+<meta property="og:title" content="Electronic Woods · Rave en el bosque cerca de CDMX">
+<meta property="og:description" content="Electronic Woods: fiesta de música electrónica de Brujxs Collective en el bosque, Cuernavaca, Morelos. Sábado 20 de febrero, del atardecer al amanecer. Preventa $150.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://brujxs.netlify.app/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"PerformingGroup",
+"name":"Brujxs Collective",
+"description":"Brujxs Collective es un colectivo de DJs y organizador de eventos de música electrónica en Cuernavaca, Morelos. Lo integran talentos de la escena local y organiza fiestas, raves y eventos privados.",
+"genre":["Techno","Tech House","Psytrance"],
+"areaServed":["Cuernavaca","Morelos","Ciudad de México"],
+"url":"https://brujxs.netlify.app/",
+"sameAs":["https://www.instagram.com/brujxsc/","https://www.mixcloud.com/josearkaos/"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MusicEvent",
+"name":"Electronic Woods",
+"description":"Electronic Woods es una fiesta de música electrónica de Brujxs Collective: rave en el bosque cerca de Cuernavaca, Morelos, del atardecer al amanecer, con dos escenarios, fuego ritual, performers y arte UV. La ubicación exacta se comparte con el boleto.",
+"startDate":"2027-02-20T17:00:00-06:00",
+"endDate":"2027-02-21T12:00:00-06:00",
+"eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
+"eventStatus":"https://schema.org/EventScheduled",
+"location":{"@type":"Place","name":"Bosque — ubicación con boleto","address":{"@type":"PostalAddress","addressLocality":"Cuernavaca","addressRegion":"Morelos","addressCountry":"MX"}},
+"organizer":{"@type":"PerformingGroup","name":"Brujxs Collective","url":"https://brujxs.netlify.app/"},
+"performer":{"@type":"PerformingGroup","name":"Brujxs Collective"},
+"offers":[{"@type":"Offer","name":"Preventa","price":"150","priceCurrency":"MXN","availability":"https://schema.org/InStock","url":"https://brujxs.netlify.app/boletos.html"},
+{"@type":"Offer","name":"Puerta","price":"200","priceCurrency":"MXN","availability":"https://schema.org/InStock","url":"https://brujxs.netlify.app/boletos.html"}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>
+document.documentElement.lang = localStorage.getItem('bx-lang') || 'es';
+function bxToggle() {
+  var n = document.documentElement.lang === 'es' ? 'en' : 'es';
+  document.documentElement.lang = n;
+  try { localStorage.setItem('bx-lang', n); } catch (e) {}
+}
+</script>
+</head>
+<body>
+<nav class="tabs">
+  <div class="brand-col">
+    <a class="brand" href="inicio.html" aria-label="Brujxs Collective"><img src="logo.png" alt=""></a>
+    <button class="lang-btn nav-lang" onclick="bxToggle()" aria-label="Switch language">ES / EN</button>
+  </div>
+  <a href="inicio.html"><span class="es">Inicio</span><span class="en">Home</span></a><a href="rituales.html"><span class="es">Rituales</span><span class="en">Rituals</span></a><a href="manifiesto.html"><span class="es">Manifiesto</span><span class="en">Manifesto</span></a><a href="manada.html"><span class="es">El equipo</span><span class="en">The team</span></a><a href="radio.html"><span class="es">Radio</span><span class="en">Radio</span></a><a href="merch.html"><span class="es">Merch</span><span class="en">Merch</span></a><a href="boletos.html" aria-current="page"><span class="es">Boletos</span><span class="en">Tickets</span></a>
+</nav>
+<svg width="0" height="0" aria-hidden="true"><defs>
+  <radialGradient id="moon" cx="38%" cy="35%">
+    <stop offset="0%" stop-color="#ffffff"/><stop offset="55%" stop-color="#e8e6f5"/><stop offset="100%" stop-color="#b9b0e0"/>
+  </radialGradient>
+  <radialGradient id="moonshade" cx="30%" cy="28%">
+    <stop offset="62%" stop-color="#1d0e2c" stop-opacity="0"/><stop offset="100%" stop-color="#1d0e2c" stop-opacity=".30"/>
+  </radialGradient>
+  <radialGradient id="fireglow" cx="50%" cy="60%">
+    <stop offset="0%" stop-color="#e24d8b" stop-opacity=".5"/><stop offset="45%" stop-color="#9887ef" stop-opacity=".22"/><stop offset="100%" stop-color="#9887ef" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="sun" cx="50%" cy="100%">
+    <stop offset="0%" stop-color="#ffe9c4"/><stop offset="60%" stop-color="#f5a35c"/><stop offset="100%" stop-color="#d9754a" stop-opacity="0"/>
+  </radialGradient>
+</defs></svg>
+<div class="page-head">
+  <h1><span class="es">Boletos</span><span class="en">Tickets</span></h1>
+  <p class="lead"><span class="es">El único canal oficial de boletos es nuestro Instagram. Sin reventa, sin terceros.</span><span class="en">Our Instagram is the only official ticket channel. No resale, no third parties.</span></p>
+</div>
+
+<section id="tickets" style="padding-top:30px">
+  <div class="in">
+    <div class="tix-card">
+      <h3>Electronic Woods</h3>
+      <p class="meta"><span class="es">Sábado 20 de febrero · en el bosque · del atardecer al amanecer · cupo limitado a 200 brujxs</span><span class="en">Saturday, February 20 · in the forest · sunset to sunrise · capacity limited to 200 brujxs</span></p>
+      <div class="tix-prices">
+        <div><b>$150 <small>MXN</small></b><span><span class="es">Preventa</span><span class="en">Presale</span></span></div>
+        <div><b>$200 <small>MXN</small></b><span><span class="es">Puerta</span><span class="en">Door</span></span></div>
+      </div>
+      <p class="tix-note"><span class="es">Incluye dos escenarios, fuego ritual, performers, mapping, estaciones de arte UV y barra en sitio. La ubicación exacta se comparte con tu boleto.</span><span class="en">Includes two stages, ritual fire, performers, mapping, UV art stations and an on-site bar. The exact location is shared with your ticket.</span></p>
+      <a class="col-cta" target="_blank" rel="noopener" href="https://www.instagram.com/brujxsc/"><span class="es">Comprar por Instagram DM</span><span class="en">Buy via Instagram DM</span></a>
+    </div>
+    <div class="official">
+      <b><span class="es">Solo canales oficiales</span><span class="en">Official channels only</span></b>
+      <p><span class="es">Los boletos se consiguen únicamente por mensaje directo en @brujxsc. No compres boletos a terceros: no podremos reconocerlos en la entrada.</span><span class="en">Tickets are available only by direct message at @brujxsc. Don't buy from third parties: we won't be able to honor them at the door.</span></p>
+    </div>
+  </div>
+</section><section id="booking" style="padding-top:0">
+  <div class="in">
+    <div class="official">
+      <b><span class="es">Booking — DJ para tu evento en Morelos y CDMX</span><span class="en">Booking — DJs for your event in Morelos & CDMX</span></b>
+      <p><span class="es">Contrata a Brujxs Collective para tu fiesta privada, venue o festival: DJs de techno, tech house y psytrance, con danza, performance y producción. Escríbenos por DM a @brujxsc.</span><span class="en">Book Brujxs Collective for your private party, venue or festival: techno, tech house and psytrance DJs, with dance, performance and production. DM us at @brujxsc.</span></p>
+      <a class="col-cta" target="_blank" rel="noopener" href="https://www.instagram.com/brujxsc/"><span class="es">Booking por Instagram DM</span><span class="en">Booking via Instagram DM</span></a>
+    </div>
+  </div>
+</section>
+<footer>
+  <svg class="dawn" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="720" cy="300" r="190" fill="url(#sun)"/>
+    <path d="M0 300 L0 250 L50 190 L100 252 L145 210 L190 254 L245 185 L300 252 L350 215 L400 255 L455 190 L510 253 L560 214 L610 255 L665 188 L720 252 L775 212 L830 254 L885 186 L940 252 L990 215 L1040 255 L1095 190 L1150 253 L1200 212 L1250 254 L1305 188 L1360 250 L1440 230 L1440 300 Z" fill="#3a1a28" opacity=".85"/>
+    <text x="720" y="120" text-anchor="middle" fill="#3a1a28" font-family="Michroma" font-size="13" letter-spacing="6">EL FUEGO SE APAGA AL AMANECER</text>
+  </svg>
+  <div style="background:#d98a55">
+    <div class="foot-in">
+      <a class="ig" href="https://www.instagram.com/brujxsc/">@brujxsc</a>
+      <p><span class="es">Brujxs Collective — colectivo independiente, sin patrocinios. Boletos e info únicamente por nuestro Instagram oficial.</span><span class="en">Brujxs Collective — independent collective, no sponsors. Tickets and info only through our official Instagram.</span></p>
+    </div>
+  </div>
+</footer>
+<script id="bx-pjax">
+(function () {
+  if (window === window.top) {
+    var pg = location.pathname.split("/").pop() || "inicio.html";
+    location.replace("index.html?p=" + encodeURIComponent(pg) + location.hash);
+    return;
+  }
+  function runScripts(root) {
+    (root.tagName === "SCRIPT" ? [root] : Array.from(root.querySelectorAll ? root.querySelectorAll("script") : [])).forEach(function (old) {
+      if (old.id === "bx-pjax") { old.remove(); return; }
+      var s = document.createElement("script");
+      if (old.src) { s.src = old.src; } else { s.textContent = "(function(){\n" + old.textContent + "\n})();"; }
+      old.replaceWith(s);
+    });
+  }
+  function swapTo(html, url, push) {
+    var doc = new DOMParser().parseFromString(html, "text/html");
+    document.title = doc.title;
+    var dock = document.querySelector(".mix-dock");
+    var incoming = doc.querySelector(".mix-dock"); if (incoming) incoming.remove();
+    Array.from(document.body.children).forEach(function (el) { if (el !== dock) el.remove(); });
+    var added = [];
+    Array.from(doc.body.children).forEach(function (el) {
+      var node = document.importNode(el, true);
+      document.body.insertBefore(node, dock);
+      added.push(node);
+    });
+    added.forEach(runScripts);
+    window.scrollTo(0, 0);
+    if (push) history.pushState({ bx: 1 }, "", url);
+  }
+  function load(url, push) {
+    fetch(url).then(function (r) { return r.ok ? r.text() : Promise.reject(); })
+      .then(function (html) { swapTo(html, url, push); })
+      .catch(function () { location.href = url; });
+  }
+  document.addEventListener("click", function (e) {
+    if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    var a = e.target.closest ? e.target.closest("a") : null;
+    if (!a || a.target || a.hasAttribute("download")) return;
+    var href = a.getAttribute("href") || "";
+    if (href.charAt(0) === "#") return;
+    if (a.hostname !== location.hostname) { a.target = "_blank"; a.rel = "noopener"; return; }
+    if (!/(\.html$|\/$)/.test(a.pathname)) return;
+    e.preventDefault();
+    load(a.href, true);
+  });
+  window.addEventListener("popstate", function () { load(location.href, false); });
+  history.replaceState({ bx: 1 }, "", location.href);
+})();
+
+  (function(){
+    if(window.__bxLb) return; window.__bxLb=true;
+    var ov=document.createElement('div'); ov.id='bx-lb';
+    ov.innerHTML='<img alt="">';
+    document.body.appendChild(ov);
+    var im=ov.querySelector('img');
+    document.addEventListener('click',function(e){
+      var img=e.target.closest('.ph img, .gal img');
+      if(img){ im.src=img.src; ov.classList.add('open'); document.body.style.overflow='hidden'; return; }
+      if(e.target===ov||e.target===im){ ov.classList.remove('open'); im.src=''; document.body.style.overflow=''; }
+    });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ ov.classList.remove('open'); document.body.style.overflow=''; } });
+  })();
+  (function(){
+    if(window.__bxMb) return; window.__bxMb=true;
+    var mb=document.createElement('div'); mb.id='bx-mb';
+    document.body.appendChild(mb);
+    function close(){ mb.classList.remove('open'); mb.innerHTML=''; document.body.style.overflow=''; }
+    document.addEventListener('click',function(e){
+      var mem=e.target.closest('.member');
+      if(mem && !e.target.closest('a')){
+        var pic=mem.querySelector('img.pic'), mi=mem.querySelector('.mi');
+        mb.innerHTML='<div class="mb-card">'+(pic?'<img src="'+pic.getAttribute('src')+'" alt="">':'')+(mi?mi.outerHTML:'')+'</div>';
+        mb.classList.add('open'); document.body.style.overflow='hidden';
+        return;
+      }
+      if(e.target===mb) close();
+    });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+  })();
+</script>
+</body>
+</html>
