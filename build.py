@@ -881,6 +881,25 @@ brujo = f"""<div class="page-head">
   </div>
 </section>"""
 
+ew = f"""<section style="padding-top:90px">
+  <div class="in">
+    <img src="flyer-preview.jpg" alt="Flyer de Electronic Woods II, rave en el bosque de Brujxs Collective" style="width:100%;max-width:720px;display:block;margin:0 auto;border-radius:18px;border:1px solid rgba(152,135,239,.22)">
+    <div class="tix-card" style="max-width:720px;margin:26px auto 0">
+      <h3>Electronic Woods II</h3>
+      <p class="meta">{b("Sábado 20 de febrero · en el bosque · del atardecer al amanecer · cupo limitado a 200 brujxs",
+                         "Saturday, February 20 · in the forest · sunset to sunrise · capacity limited to 200 brujxs")}</p>
+      <div class="tix-prices">
+        <div><b>$150 <small>MXN</small></b><span>{b("Preventa","Presale")}</span></div>
+        <div><b>$200 <small>MXN</small></b><span>{b("Puerta","Door")}</span></div>
+      </div>
+      <p class="tix-note">{b("La continuación de Electronic Woods I: el ritual vuelve al bosque, ahora del atardecer al amanecer. Dos escenarios, fuego ritual, performers, mapping y arte UV. La ubicación exacta se comparte con tu boleto.",
+                             "The continuation of Electronic Woods I: the ritual returns to the forest, now from sunset to sunrise. Two stages, ritual fire, performers, mapping and UV art. The exact location is shared with your ticket.")}</p>
+      <p class="tix-note">{b("¿Cómo se vivió la primera? Mira la galería de","How was the first one? See the gallery of")} <a class="lk" href="ritual-electronic-jungle-2.html">Electronic Woods I</a>.</p>
+      <a class="col-cta" id="ew-passline" href="boletos.html">{b("Boletos — muy pronto en Passline","Tickets — coming soon on Passline")}</a>
+    </div>
+  </div>
+</section>"""
+
 PAGES = [
     ("inicio.html", "Brujxs Collective · Colectivo de artistas en Cuernavaca", "Brujxs Collective · artist collective in Cuernavaca",
      "Colectivo de artistas de Cuernavaca, Morelos. Fiestas de techno, tech house y psytrance, raves en el bosque y booking de DJs en Morelos y CDMX.", landing),
@@ -896,6 +915,8 @@ PAGES = [
      "Brujxs Collection — la ropa del colectivo de artistas de Cuernavaca. Ropa para almas libres.", merch),
     ("boletos.html", "Electronic Woods · Rave en el bosque cerca de CDMX", "Electronic Woods · Forest rave near CDMX",
      "Electronic Woods: fiesta de música electrónica de Brujxs Collective en el bosque, Cuernavaca, Morelos. Sábado 20 de febrero, del atardecer al amanecer. Preventa $150.", boletos + BOOKING),
+    ("ew.html", "Electronic Woods II · Rave en el bosque | Brujxs Collective", "Electronic Woods II · Forest rave | Brujxs Collective",
+     "Electronic Woods II: la rave en el bosque de Brujxs Collective, cerca de Cuernavaca y CDMX. Sábado 20 de febrero, del atardecer al amanecer. Preventa $150.", ew),
     ("brujo.html", "Brujo · Fiesta techno en Cuernavaca | Brujxs Collective", "Brujo · Techno party in Cuernavaca | Brujxs Collective",
      "Brujo, A Dream Techno Party: la fiesta techno de Brujxs Collective en Garden Haus Social Club, centro de Cuernavaca. Sábado 16 de enero, 9 pm, +18. Preventa $70 en Passline.", brujo + BOOKING),
 ]

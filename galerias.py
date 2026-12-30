@@ -7,9 +7,11 @@ RITUALES = [
          desc_es="A Dream Techno Party — Garden Haus Social Club, centro de Cuernavaca.",
          desc_en="A Dream Techno Party — Garden Haus Social Club, downtown Cuernavaca.",
          photos=[], vids=[]),
- dict(slug="electronic-woods-2", title="Electronic Woods II", date="20 feb 2027", cover="flyer-preview.jpg",
-      desc_es="El próximo ritual: rave en el bosque, luna llena.", desc_en="The next ritual: forest rave, full moon.",
-      link="boletos.html", photos=[], vids=[], credit=None),
+ # (oculto por ahora — restaurar cuando se confirme)
+# dict(slug="electronic-woods-2", title="Electronic Woods II", date="20 feb 2027", cover="flyer-preview.jpg",
+#       desc_es="El próximo ritual: rave en el bosque, luna llena.", desc_en="The next ritual: forest rave, full moon.",
+#       link="ew.html", photos=[], vids=[], credit=None),
+
  dict(slug="aquelarre-2", title="Aquelarre II", date="18 dic 2026", cover="aq2-03.jpg",
       desc_es="Segundo aniversario del aquelarre.", desc_en="Second anniversary of the coven.",
       photos=[
