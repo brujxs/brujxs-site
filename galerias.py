@@ -106,13 +106,12 @@ RITUALES = [
         ("sr-3.jpg","ÖDD en rojo","ÖDD in red","El letrero ÖDD en rojo y azul, Secret Room"),
       ],
       vids=["sr-vid1.mp4","sr-vid2.mp4","sr-vid3.mp4|wide","sr-vid4.mp4"], credit=None),
- dict(slug="kucoolkan", title="KuCoolKan Party", date="16 may 2026", cover="kck-1.jpg",
+ dict(slug="kucoolkan", title="KuCoolKan Party", date="16 may 2026", cover="kck-flyer.jpg",
       desc_es="Ritual para honrar a nuestros ancestros y a la serpiente emplumada — música prehispánica en vivo abriendo la noche.", desc_en="A ritual honoring our ancestors and the feathered serpent — live pre-Hispanic music opening the night.",
       photos=[
-        ("kck-1.jpg","El penacho","The headdress","Penacho de plumas en la KuCoolKan Party de Brujxs"),
-        ("kck-2.jpg","En los decks","On the decks","DJ de Brujxs mezclando en la KuCoolKan Party"),
+        ("kck-flyer.jpg","El flyer","The flyer","Flyer de la KuCoolKan Party de Brujxs con iguana de lentes"),
       ],
-      vids=["kck-maya.mp4|wide","kck-vid1.mp4","kck-vid2.mp4","kck-vid3.mp4|wide"], credit=None),
+      vids=["kck-maya.mp4|wide","kck-vid1.mp4","kck-vid4.mp4","kck-vid5.mp4"], credit=None),
  dict(slug="spring-rave", title="Spring Rave", date="18 abr 2026", cover="spr-1.jpg",
       desc_es="El rave de primavera.", desc_en="The spring rave.",
       photos=[
