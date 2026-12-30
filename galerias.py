@@ -2,6 +2,11 @@
 # Formato: ver README. Los videos .mp4 viven en el repo; los demás son IDs de Google Drive.
 
 RITUALES = [
+    dict(slug="brujo", title="Brujo · Vol. 1", date="16 ene 2027",
+         cover="brujo-flyer.jpg", link="brujo.html",
+         desc_es="A Dream Techno Party — Garden Haus Social Club, centro de Cuernavaca.",
+         desc_en="A Dream Techno Party — Garden Haus Social Club, downtown Cuernavaca.",
+         photos=[], vids=[]),
  dict(slug="electronic-woods-2", title="Electronic Woods II", date="20 feb 2027", cover="flyer-preview.jpg",
       desc_es="El próximo ritual: rave en el bosque, luna llena.", desc_en="The next ritual: forest rave, full moon.",
       link="boletos.html", photos=[], vids=[], credit=None),

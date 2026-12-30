@@ -169,6 +169,22 @@ EVENT_JSONLD = """<script type="application/ld+json">
 {"@type":"Offer","name":"Puerta","price":"200","priceCurrency":"MXN","availability":"https://schema.org/InStock","url":"https://brujxs.mx/boletos.html"}]}
 </script>"""
 
+BRUJO_JSONLD = """<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MusicEvent",
+"name":"Brujo \u00b7 A Dream Techno Party",
+"description":"Brujo es la fiesta techno de Brujxs Collective en el centro de Cuernavaca: una noche de techno mexicano con DJs de la escena de Morelos y performance en vivo. Solo +18.",
+"startDate":"2027-01-16T21:00:00-06:00",
+"endDate":"2027-01-17T03:00:00-06:00",
+"eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
+"eventStatus":"https://schema.org/EventScheduled",
+"image":"https://brujxs.mx/brujo-flyer.jpg",
+"location":{"@type":"Place","name":"Garden Haus Social Club","address":{"@type":"PostalAddress","streetAddress":"Blvd. Benito Ju\u00e1rez 302","addressLocality":"Cuernavaca","addressRegion":"Morelos","addressCountry":"MX"}},
+"organizer":{"@type":"PerformingGroup","name":"Brujxs Collective","url":"https://brujxs.mx/"},
+"performer":[{"@type":"MusicGroup","name":"Jacky"},{"@type":"MusicGroup","name":"Hikur"},{"@type":"MusicGroup","name":"Zagal"},{"@type":"MusicGroup","name":"Ponna"},{"@type":"MusicGroup","name":"Emix"}],
+"offers":[{"@type":"Offer","name":"Preventa Brujo","price":"70","priceCurrency":"MXN","availability":"https://schema.org/InStock","url":"https://www.passline.com/eventos/brujo-a-dream-techno-party"},
+{"@type":"Offer","name":"Puerta","price":"100","priceCurrency":"MXN","availability":"https://schema.org/InStock","url":"https://brujxs.mx/brujo.html"}]}
+</script>"""
+
 def fix_ext(html):
     return html.replace('<a class="lk" href="https://', '<a class="lk" target="_blank" rel="noopener" href="https://').replace('<a class="col-cta" href="https://', '<a class="col-cta" target="_blank" rel="noopener" href="https://')
 
@@ -188,6 +204,7 @@ def page(fname, title_es, title_en, desc, body):
 <meta name="twitter:card" content="summary_large_image">
 {ORG_JSONLD}
 {EVENT_JSONLD if fname in ("inicio.html", "boletos.html") else ""}
+{BRUJO_JSONLD if fname in ("inicio.html", "boletos.html", "brujo.html") else ""}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
@@ -271,8 +288,8 @@ landing = f'''<header class="hero">
     <p class="tagline">Rituals for a new generation</p>
     <div class="next-strip">
       <span class="lbl">{b("Próximo ritual", "Next ritual")}</span>
-      <span class="ev"><b>Electronic Woods</b> — {b("20 feb · en el bosque", "Feb 20 · in the forest")}</span>
-      <a href="boletos.html">{b("Boletos", "Tickets")}</a>
+      <span class="ev"><b>Brujo</b> — {b("16 ene · Garden Haus, centro de Cuernavaca", "Jan 16 · Garden Haus, downtown Cuernavaca")}</span>
+      <a href="brujo.html">{b("Boletos", "Tickets")}</a>
     </div>
   </div>
 </header>
@@ -294,7 +311,7 @@ landing = f'''<header class="hero">
       <a class="door" href="manada.html"><b>{b("El equipo","The team")}</b><span>{b("DJs, performers y quién hace qué","DJs, performers & who does what")}</span></a>
       <a class="door" href="rituales.html"><b>{b("Rituales","Rituals")}</b><span>{b("Las fiestas: pasadas y por venir, con archivo visual","The parties: past & upcoming, with photo archive")}</span></a>
       <a class="door" href="merch.html"><b>Merch</b><span>{b("La Brujxs Collection — ropa para almas libres","The Brujxs Collection — clothing for free souls")}</span></a>
-      <a class="door" href="boletos.html"><b>{b("Boletos","Tickets")}</b><span>Electronic Woods — {b("20 feb","Feb 20")}</span></a>
+      <a class="door" href="boletos.html"><b>{b("Boletos","Tickets")}</b><span>Brujo — {b("16 ene","Jan 16")} · Electronic Woods — {b("20 feb","Feb 20")}</span></a>
     </div>
   </div>
 </section>
@@ -752,12 +769,25 @@ BOOKING = f"""<section id="booking" style="padding-top:0">
 # ============================================================ BOLETOS
 boletos = f'''<div class="page-head">
   <h1>{b("Boletos","Tickets")}</h1>
-  <p class="lead">{b("El único canal oficial de boletos es nuestro Instagram. Sin reventa, sin terceros.",
-                     "Our Instagram is the only official ticket channel. No resale, no third parties.")}</p>
+  <p class="lead">{b("Canales oficiales: Passline para Brujo y nuestro Instagram para Electronic Woods. Sin reventa, sin terceros.",
+                     "Official channels: Passline for Brujo and our Instagram for Electronic Woods. No resale, no third parties.")}</p>
 </div>
 
 <section id="tickets" style="padding-top:30px">
   <div class="in">
+    <div class="tix-card">
+      <h3>Brujo · A Dream Techno Party</h3>
+      <p class="meta">{b("Sábado 16 de enero · Garden Haus Social Club, centro de Cuernavaca · desde las 9 pm · solo +18",
+                         "Saturday, January 16 · Garden Haus Social Club, downtown Cuernavaca · from 9 pm · 18+ only")}</p>
+      <div class="tix-prices">
+        <div><b>$70 <small>MXN</small></b><span>{b("Preventa — Passline","Presale — Passline")}</span></div>
+        <div><b>$100 <small>MXN</small></b><span>{b("Puerta","Door")}</span></div>
+      </div>
+      <p class="tix-note">{b("Techno mexicano toda la noche: Jacky, Hikur, Zagal, Ponna y Emix, con el performance en vivo de Poison y Zhao.",
+                             "Mexican techno all night: Jacky, Hikur, Zagal, Ponna & Emix, with a live performance by Poison & Zhao.")}</p>
+      <a class="col-cta" href="https://www.passline.com/eventos/brujo-a-dream-techno-party">{b("Comprar en Passline","Buy on Passline")}</a>
+      &nbsp; <a class="lk" href="brujo.html">{b("Ver el evento →","See the event →")}</a>
+    </div>
     <div class="tix-card">
       <h3>Electronic Woods</h3>
       <p class="meta">{b("Sábado 20 de febrero · en el bosque · del atardecer al amanecer · cupo limitado a 200 brujxs",
@@ -778,6 +808,50 @@ boletos = f'''<div class="page-head">
   </div>
 </section>'''
 
+brujo = f"""<div class="page-head">
+  <h1>Brujo <span style="opacity:.65">· A Dream Techno Party</span></h1>
+  <p class="lead">{b("La noche techno de Brujxs en el centro de Cuernavaca. Sábado 16 de enero · Garden Haus Social Club · desde las 9 pm, DJs a partir de las 10 pm · solo +18.",
+                     "The Brujxs techno night in downtown Cuernavaca. Saturday, January 16 · Garden Haus Social Club · from 9 pm, DJs from 10 pm · 18+ only.")}</p>
+</div>
+
+<section style="padding-top:16px">
+  <div class="in">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:26px;align-items:start">
+      <img src="brujo-flyer.jpg" alt="Flyer de Brujo, A Dream Techno Party de Brujxs Collective en Garden Haus Social Club, Cuernavaca" style="width:100%;border-radius:18px;border:1px solid rgba(152,135,239,.22)">
+      <div>
+        <div class="tix-card" style="margin-top:0">
+          <h3>{b("La noche","The night")}</h3>
+          <p class="meta">{b("Puro talento de la escena de Morelos tocando techno mexicano toda la noche.",
+                             "Pure Morelos-scene talent playing Mexican techno all night.")}</p>
+          <p class="tix-note" style="font-size:1.05em;line-height:1.9"><b>Jacky</b> · <b>Hikur</b> · <b>Zagal</b> · <b>Ponna</b> · <b>Emix</b><br>
+          {b("Performance en vivo:","Live performance:")} <b>Poison</b> &amp; <b>Zhao</b></p>
+          <div class="tix-prices">
+            <div><b>$70 <small>MXN</small></b><span>{b("Preventa — Passline","Presale — Passline")}</span></div>
+            <div><b>$100 <small>MXN</small></b><span>{b("Puerta","Door")}</span></div>
+          </div>
+          <p class="tix-note">📍 Garden Haus Social Club — Blvd. Benito Juárez 302, Centro, Cuernavaca.<br>
+          {b("Si vienes de la CDMX, estamos a una hora: trae a tu crew y hazlo plan de fin de semana.",
+             "Coming from Mexico City? We're an hour away: bring your crew and make it a weekend plan.")}</p>
+          <a class="col-cta" href="https://www.passline.com/eventos/brujo-a-dream-techno-party">{b("Comprar boletos en Passline","Buy tickets on Passline")}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="passline" style="padding-top:34px">
+  <div class="in">
+    <h2>{b("Boletos","Tickets")}</h2>
+    <p class="lead">{b("Compra tu preventa aquí mismo, sin salir del sitio. Boletos oficiales vía Passline.",
+                       "Buy your presale right here, without leaving the site. Official tickets via Passline.")}</p>
+    <div style="border-radius:18px;overflow:hidden;border:1px solid rgba(152,135,239,.25);background:#0a0618">
+      <iframe src="https://www.passline.com/eventos/brujo-a-dream-techno-party" title="{b("Boletos de Brujo en Passline","Brujo tickets on Passline")}" style="width:100%;height:860px;border:0;display:block;background:#0a0618" loading="lazy" allow="payment"></iframe>
+    </div>
+    <p class="tix-note" style="margin-top:12px">{b("¿No carga el módulo? Compra directo en","Module not loading? Buy directly on")} <a class="lk" href="https://www.passline.com/eventos/brujo-a-dream-techno-party">Passline</a>.</p>
+    <img src="brujo-lineup.jpg" alt="Line-up de Brujo: Jacky, Hikur, Zagal, Ponna, Emix, Poison y Zhao" loading="lazy" style="width:100%;max-width:640px;display:block;margin:34px auto 0;border-radius:18px;border:1px solid rgba(152,135,239,.22)">
+  </div>
+</section>"""
+
 PAGES = [
     ("inicio.html", "Brujxs Collective · Colectivo de artistas en Cuernavaca", "Brujxs Collective · artist collective in Cuernavaca",
      "Colectivo de DJs de Cuernavaca, Morelos. Fiestas de techno, tech house y psytrance, raves en el bosque y booking de DJs en Morelos y CDMX.", landing),
@@ -793,6 +867,8 @@ PAGES = [
      "Brujxs Collection — la ropa del colectivo de artistas de Cuernavaca. Ropa para almas libres.", merch),
     ("boletos.html", "Electronic Woods · Rave en el bosque cerca de CDMX", "Electronic Woods · Forest rave near CDMX",
      "Electronic Woods: fiesta de música electrónica de Brujxs Collective en el bosque, Cuernavaca, Morelos. Sábado 20 de febrero, del atardecer al amanecer. Preventa $150.", boletos + BOOKING),
+    ("brujo.html", "Brujo · Fiesta techno en Cuernavaca | Brujxs Collective", "Brujo · Techno party in Cuernavaca | Brujxs Collective",
+     "Brujo, A Dream Techno Party: la fiesta techno de Brujxs Collective en Garden Haus Social Club, centro de Cuernavaca. Sábado 16 de enero, 9 pm, +18. Preventa $70 en Passline.", brujo + BOOKING),
 ]
 
 SHELL = f"""<!DOCTYPE html>
