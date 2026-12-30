@@ -150,7 +150,7 @@ ORG_JSONLD = """<script type="application/ld+json">
 "description":"Brujxs Collective es un colectivo de DJs y organizador de eventos de m\u00fasica electr\u00f3nica en Cuernavaca, Morelos. Lo integran talentos de la escena local y organiza fiestas, raves y eventos privados.",
 "genre":["Techno","Tech House","Psytrance"],
 "areaServed":["Cuernavaca","Morelos","Ciudad de M\u00e9xico"],
-"url":"https://brujxs.netlify.app/",
+"url":"https://brujxs.mx/",
 "sameAs":["https://www.instagram.com/brujxsc/","https://www.mixcloud.com/josearkaos/"]}
 </script>"""
 
@@ -163,10 +163,10 @@ EVENT_JSONLD = """<script type="application/ld+json">
 "eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
 "eventStatus":"https://schema.org/EventScheduled",
 "location":{"@type":"Place","name":"Bosque \u2014 ubicaci\u00f3n con boleto","address":{"@type":"PostalAddress","addressLocality":"Cuernavaca","addressRegion":"Morelos","addressCountry":"MX"}},
-"organizer":{"@type":"PerformingGroup","name":"Brujxs Collective","url":"https://brujxs.netlify.app/"},
+"organizer":{"@type":"PerformingGroup","name":"Brujxs Collective","url":"https://brujxs.mx/"},
 "performer":{"@type":"PerformingGroup","name":"Brujxs Collective"},
-"offers":[{"@type":"Offer","name":"Preventa","price":"150","priceCurrency":"MXN","availability":"https://schema.org/InStock","url":"https://brujxs.netlify.app/boletos.html"},
-{"@type":"Offer","name":"Puerta","price":"200","priceCurrency":"MXN","availability":"https://schema.org/InStock","url":"https://brujxs.netlify.app/boletos.html"}]}
+"offers":[{"@type":"Offer","name":"Preventa","price":"150","priceCurrency":"MXN","availability":"https://schema.org/InStock","url":"https://brujxs.mx/boletos.html"},
+{"@type":"Offer","name":"Puerta","price":"200","priceCurrency":"MXN","availability":"https://schema.org/InStock","url":"https://brujxs.mx/boletos.html"}]}
 </script>"""
 
 def fix_ext(html):
@@ -184,7 +184,7 @@ def page(fname, title_es, title_en, desc, body):
 <meta property="og:title" content="{H.escape(title_es)}">
 <meta property="og:description" content="{H.escape(desc)}">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://brujxs.netlify.app/logo.png">
+<meta property="og:image" content="https://brujxs.mx/logo.png">
 <meta name="twitter:card" content="summary_large_image">
 {ORG_JSONLD}
 {EVENT_JSONLD if fname in ("inicio.html", "boletos.html") else ""}
@@ -540,134 +540,7 @@ _RIT_BODY = """%%RITCARDS%%
 def ph(src, cap_es, cap_en, alt):
     return f'<div class="ph"><img src="{src}" alt="{alt}" loading="lazy"><span>{b(cap_es,cap_en)}</span></div>'
 
-RITUALES = [
- dict(slug="electronic-woods-2", title="Electronic Woods II", date="20 feb 2027", cover="flyer-preview.jpg",
-      desc_es="El próximo ritual: rave en el bosque, luna llena.", desc_en="The next ritual: forest rave, full moon.",
-      link="boletos.html", photos=[], vids=[], credit=None),
- dict(slug="aquelarre-2", title="Aquelarre II", date="18 dic 2026", cover="aq2-03.jpg",
-      desc_es="Segundo aniversario del aquelarre.", desc_en="Second anniversary of the coven.",
-      photos=[
-        ("aq2-01.jpg","La cabina en el aro","The booth in the ring","DJ de Brujxs Collective en el aro de neón, Aquelarre II Cuernavaca"),
-        ("aq2-02.jpg","El aro y la pista","The ring and the floor","Aro de neón y pista reflejada en el espejo, Aquelarre II"),
-        ("aq2-03.jpg","Retrato en el aro","Portrait in the ring","Retrato de DJ en el aro de neón, fiesta de techno en Cuernavaca"),
-        ("aq2-04.jpg","El lobo UV de Arkanida","Arkanida's UV wolf","Mural UV del lobo de Brujxs pintado por Arkanida"),
-        ("aq2-05.jpg","DJ Lorenzana & invitado","DJ Lorenzana & guest","DJ Lorenzana y un invitado en la cabina del Aquelarre II"),
-        ("aq2-06.jpg","DJ Lorenzana","DJ Lorenzana","DJ Lorenzana de Brujxs Collective mezclando en Aquelarre II"),
-        ("aq2-07.jpg","La dancer de plata","The silver dancer","Dancer con capucha metálica en luz roja, Aquelarre II"),
-        ("aq2-08.jpg","Cuerpo entero","Full body","Dancer de Brujxs en el aro de neón, cuerpo entero"),
-        ("aq2-09.jpg","El visor","The visor","Retrato con visor cyber en rojo y azul, Aquelarre II"),
-        ("aq2-10.jpg","En los decks","On the decks","DJs en los decks del Aquelarre II con Traktor"),
-        ("aq2-11.jpg","Erin pintando UV","Erin painting UV","Erin de Brujxs Collective pintando arte UV en plena fiesta"),
-        ("aq2-12.jpg","La cabina a través del aro","The booth through the ring","La cabina vista a través del aro de neón, Aquelarre II"),
-        ("aq2-13.jpg","La pista","The floor","Pista de baile del Aquelarre II en rojo y azul"),
-        ("aq2-14.jpg","La encapuchada","The hooded one","DJ encapuchada en el aro de neón, Aquelarre II"),
-        ("aq2-15.jpg","En la proyección","In the projection","Performer bajo la proyección de video mapping, Aquelarre II"),
-        ("gal-aquelarre.jpg","Arkaos & Pona","Arkaos & Pona","Arkaos y Ponna, DJs de Brujxs Collective, en Aquelarre II"),
-        ("gal-cabina.jpg","La cabina","The booth","Cabina de DJ en Aquelarre II, Cuernavaca"),
-      ],
-      vids=["aq2-reel.mp4"],
-      credit=('Fotos: Dominik Warlop · Hug the Hyena — Reel: <a class="lk" href="https://www.instagram.com/il_harryvidaurri" target="_blank" rel="noopener">Harry Vidaurri</a>','Photos: Dominik Warlop · Hug the Hyena — Reel: <a class="lk" href="https://www.instagram.com/il_harryvidaurri" target="_blank" rel="noopener">Harry Vidaurri</a>')),
- dict(slug="casa-calavera", title="Casa Calavera takeover", date="19 dic 2026 · Tepoztlán", cover="gal-calavera2.jpg",
-      desc_es="Takeover del colectivo en Casa Calavera.", desc_en="Collective takeover at Casa Calavera.",
-      photos=[
-        ("gal-calavera2.jpg","B2B en Casa Calavera","B2B at Casa Calavera","Arkaos y DJ de Brujxs en b2b durante el takeover de Casa Calavera, Tepoztlán"),
-        ("gal-calavera1.jpg","La cabina del venue","The venue booth","DJ de Brujxs Collective con playera de la colección en Casa Calavera, Tepoztlán"),
-        ("cc6.jpg","La casa completa","The whole house","El salón de Casa Calavera con DJ de Brujxs al fondo, Tepoztlán"),
-        ("cc3.jpg","Polaroids y sigilos","Polaroids & sigils","Pared de polaroids con el sticker de Brujxs en Casa Calavera"),
-        ("cc5.jpg","El guardián","The guardian","Calavera con audífonos en el atrapasueños de Casa Calavera"),
-        ("cc4.jpg","Entre la madera","In the woodwork","Posando en la estructura de madera de Casa Calavera, Tepoztlán"),
-      ],
-      vids=["1Ovnx1uaeEwNRvJvEy_rgdfyzMhFI5nYP","1PKZCN27hHjBF7MaNCiKFs-BE7S2-5-_q","1wj2dFYlTbLsOPzWt4T2EAGuHcp2KVbQv","1vzDgrCA1CKSMWgMGfMCerN9s4JEQRkEe","1c2QopuTeffWlXrbj5uhNFZLEOQTKsWh3"], credit=None),
- dict(slug="electronic-jungle-2", title="Electronic Jungle 2", date="21 nov 2026", cover="ej2-3.jpg",
-      desc_es="La selva electrónica, segunda edición.", desc_en="The electronic jungle, second edition.",
-      photos=[
-        ("ej2-3.jpg","La cabina del jardín","The garden booth","DJs de Brujxs mezclando en el jardín de Electronic Jungle 2"),
-        ("ej2-1.jpg","Set de día","Daytime set","DJ de Brujxs con chamarra de luchadores en Electronic Jungle 2"),
-        ("ej2-2.jpg","Pintura UV","UV paint","Arte UV en la cara, Electronic Jungle 2 de Brujxs Collective"),
-        ("ej2-7.jpg","Poi de fuego","Fire poi","Corazón de luz con poi en la noche de Electronic Jungle 2"),
-        ("ej2-4.jpg","La gorra Brujxs","The Brujxs cap","Gorra de Brujxs Collection en Electronic Jungle 2"),
-        ("ej2-5.jpg","Actitud","Attitude","Retrato con gorra Brujxs en el jardín, Electronic Jungle 2"),
-        ("ej2-6.jpg","El campamento","The camp","Casas de campaña bajo los árboles en Electronic Jungle 2"),
-        ("woods-pano.jpg","La panorámica","The panorama","Vista panorámica de Electronic Jungle 2: mapping, fogata y pista en el bosque"),
-        ("gal-mapping.jpg","El mapping","The mapping","Video mapping en Electronic Jungle 2, rave en el bosque de Morelos"),
-        ("gal-bosque.jpg","El claro, al anochecer","The clearing at dusk","El claro del bosque al anochecer, Electronic Jungle 2"),
-      ],
-      vids=["1QXVjJv4MNQvxOFmZ6P5yyK15mIAzgfJm","1AdbdLVrrVHyTDCzEU1FWsm6zvGOiWWbm","1yrXp_6cqjhPpeRccVS4NFPWdSQmKtv3t","1phYxcGRXGBH64t54pZwrn9bgg84lEp-p","1c1Z4ULrPVqP0vztztDMfgnNXjcbwFPzU","1X9_6hv2ZexHMmor_bGX4gwzWSptE3q5N"], credit=None),
- dict(slug="house-room-3", title="The House Room vol. 3", date="31 oct 2026 · Halloween", cover="hr3d.jpg",
-      desc_es="Halloween edition.", desc_en="Halloween edition.",
-      photos=[
-        ("hr3d.jpg","El enmascarado","The masked one","DJ enmascarado de Brujxs en The House Room vol. 3, foto de LAG"),
-        ("gal-hr3b.jpg","El circo del House Room","House Room circus","Disfraces de circo frente al cartel de The House Room vol. 3"),
-      ],
-      vids=["1GfwakjIpLYEYzEmlZGEgcDP0FCNRoIbM","1DNt7NB7fmXxy6IFDXAhJ-FBVa8ogrC_G","1osKSlzuHAwV9fXphO_Nt9fWmzspvkAhM","1VxOrf1aYiTBDv9CayNx7jqrzlxgHkzz2","1pA1M2oKEn0JjdpWgGK72HvXETHXpE1O3","1GYETuS71RW3qzdILmGZB_AnYIJz8Ck7L"], credit=None),
- dict(slug="house-room-2", title="The House Room vol. 2", date="2 oct 2026", cover="hr2-2.jpg",
-      desc_es="La segunda del House Room.", desc_en="House Room round two.",
-      photos=[
-        ("hr2-2.jpg","En la cabina","In the booth","DJ de Brujxs en The House Room vol. 2 con neón"),
-        ("hr2-3.jpg","B2B","B2B","DJs en los decks de The House Room vol. 2"),
-        ("hr2-1.jpg","Poison","Poison","Lea Poison con antifaz antes de The House Room vol. 2"),
-        ("hr2-4.jpg","Brujas y neón verde","Witches & green neon","Vasos de neón verde en la barra de The House Room vol. 2"),
-      ],
-      vids=["1pEeshUW7qjKQrVQ0zviJ3udkK9cb7gq_","1uV0GwFNp4FwTZuoEp1opRB0g7VodSYeh","1P_PksCLG2doNAgxKmeE1U-8nyJA2HGV2","18f1QP68XGcao8DLV4K05Sb-HCaVfh_ip","1LncHghgthD92nnN_JDbigxzHFKFskgCV","1GHw319bObAFX7wH7E-mayene1U7eej8U"], credit=None),
- dict(slug="house-room-1", title="The House Room vol. 1", date="18 jul 2026", cover="hr1-2.jpg",
-      desc_es="Donde empezó el House Room.", desc_en="Where the House Room began.",
-      photos=[
-        ("hr1-2.jpg","La residente","The resident","DJ de Brujxs en la cabina de The House Room vol. 1"),
-        ("hr1-1.jpg","Pintura y glitter","Paint & glitter","Arte UV en la piel en The House Room vol. 1"),
-      ],
-      vids=["1Nl2EpddDYBNhT5ScWxad10fBjt95XM47","1KqD-D-OQAg-F8EUHYGwRzvbMmOKscguI","1KgmztXTLigEQWK8TlFAE5tX4rTBfvvMN","1BiggWHleviYbu8SG1FAnlZmV79Xoc4MR"], credit=None),
- dict(slug="secret-room", title="Aniversario Secret Room", date="13 jun 2026", cover="sr-4.jpg",
-      desc_es="Colaboración con el colectivo Secret Room en su aniversario — Brujxs presente con sus performers Cindie y Bueno, con show de fuego y LEDs.", desc_en="A collab with the Secret Room collective at their anniversary — Brujxs was there with performers Cindie and Bueno, bringing a fire & LED show.",
-      photos=[
-        ("sr-4.jpg","El equipo en el sillón","The team on the couch","Integrantes de Brujxs en el aniversario del Secret Room"),
-        ("sr-5.jpg","Ponchos","Ponchos","Pareja con poncho en el aniversario del Secret Room"),
-        ("sr-1.jpg","Selfie del aquelarre","Coven selfie","Selfie en el aniversario del Secret Room"),
-        ("sr-2.jpg","ÖDD","ÖDD","El letrero ÖDD en el aniversario del Secret Room"),
-        ("sr-3.jpg","ÖDD en rojo","ÖDD in red","El letrero ÖDD en rojo y azul, Secret Room"),
-      ],
-      vids=["1QT_YfhgdI5EHs2BvaEx0zMtKwGMaiSWp","1iLEtFwzTBu93Dx_O0xm77gzTdTv_BB1X","1DQTN8Pk_rcrgMKX5SsSZFMaMknRNEj0b","1g3m6vskrIZfBwaz5UB0nQormIwyb0xR-"], credit=None),
- dict(slug="kucoolkan", title="KuCoolKan Party", date="16 may 2026", cover="kck-1.jpg",
-      desc_es="Ritual para honrar a nuestros ancestros y a la serpiente emplumada — música prehispánica en vivo abriendo la noche.", desc_en="A ritual honoring our ancestors and the feathered serpent — live pre-Hispanic music opening the night.",
-      photos=[
-        ("kck-1.jpg","El penacho","The headdress","Penacho de plumas en la KuCoolKan Party de Brujxs"),
-        ("kck-2.jpg","En los decks","On the decks","DJ de Brujxs mezclando en la KuCoolKan Party"),
-      ],
-      vids=["kck-maya.mp4|wide","1eCI9OdH2ZPtKH5G_sXVWXmTa4-ttNQPG","1TziUkyE68wSgEAi31jlFKvJGGdsjGr62","130JZM4P9gv53KJ-kimIn-7b7-20INU8s"], credit=None),
- dict(slug="spring-rave", title="Spring Rave", date="18 abr 2026", cover="spr-1.jpg",
-      desc_es="El rave de primavera.", desc_en="The spring rave.",
-      photos=[
-        ("spr-1.jpg","Cara de tigre","Tiger face","Pintura facial naranja en el Spring Rave de Brujxs"),
-        ("spr-2.jpg","DJ pintado","Painted DJ","DJ Lorenzana con pintura facial y en los brazos, Spring Rave"),
-      ],
-      vids=["1Z1ERsGMkZp-pvG2SvBQ_VYvW9l_z07gE","1krX11XCmHx6MDHBtBxTBD9D4IOjfG6yv","1aXkfWPWGbQ6vbuozG9-vwPLMUYvBiZzH","18t669-1EesomnTCi7p0Y-f2e8Ik3qLxT"], credit=None),
- dict(slug="guadaluparty", title="Guadaluparty", date="12 dic 2025", cover="https://drive.google.com/thumbnail?id=1hqS9cDC_R3MNtFq7YKBazJEUbNgOMUzT&sz=w600",
-      desc_es="La fiesta guadalupana del colectivo.", desc_en="The collective's Guadalupe party.",
-      photos=[], vids=["1m36_k3Ipmd5QGl0H5vyz6BAKs6DJi96K","1StR6ynWyEz6USF5OggMjg5M7evaHLZaQ","1f-hexS_sBjfP_f4OJuURInexsLyUEgW6","1hqS9cDC_R3MNtFq7YKBazJEUbNgOMUzT","1bsJrbKWWaD-1PmG3vMQM7qAVjAM5TO_o"], credit=None),
- dict(slug="electronic-jungle-1", title="Electronic Jungle I", date="27 jun 2025", cover="https://drive.google.com/thumbnail?id=1-H1cv_qhZ07jaDEUfq15uaZe7noQ66OD&sz=w600",
-      desc_es="La primera selva electrónica.", desc_en="The first electronic jungle.",
-      photos=[], vids=["1-H1cv_qhZ07jaDEUfq15uaZe7noQ66OD","1yiSWjrnnAYp-erHuzM6kYEse5Xv2LSU9","1PvSoX5zaBoKuwOVLPBn9UmSB-cq_QKIY","1Bh252jwMu0qlyAp6I-FiVc2sMlZ3cBUM"], credit=None),
-
- dict(slug="dancers", title="Sesión · Dancers", date="por Gabriel Rozycki", cover="gal-dancer1.jpg",
-      desc_es="Las dancers del colectivo, en estudio.", desc_en="The collective's dancers, in studio.",
-      photos=[
-        ("gal-dancer1.jpg","Selva neón","Neon jungle","Dancer de Brujxs Collective entre plantas con luz UV violeta, foto de Gabriel Rozycki"),
-        ("gal-dancer2.jpg","Trenzas rosas","Pink braids","Dancer con trenzas rosas y luz morada, por Gabriel Rozycki"),
-        ("gal-dancer3.jpg","Turquesa y neón","Turquoise & neon","Dancer de Brujxs en azulejo turquesa con guantes de red rosas"),
-        ("gal-dancer4.jpg","Encaje verde","Green lace","Retrato con encaje verde neón, dancer de Brujxs Collective"),
-        ("gal-dancer5.jpg","Velo rosa","Pink veil","Dancer con velo de encaje rosa, sesión de Gabriel Rozycki"),
-        ("gal-dancer6.jpg","Rosa y verde","Pink & green","Dancer de Brujxs con velo rosa y top verde neón"),
-      ],
-      vids=[], credit=("Fotos: Gabriel Rozycki","Photos: Gabriel Rozycki")),
- dict(slug="momentos", title="Momentos", date="varios rituales", cover="gal-cindie.jpg",
-      desc_es="Instantes sueltos del equipo.", desc_en="Loose moments from the team.",
-      photos=[
-        ("gal-cindie.jpg","Cindie 💋","Cindie 💋","Cindie, DJ y performer de Brujxs Collective"),
-        ("gal-djroja.jpg","Jacky · luz roja","Jacky · red light","Jacky, DJ y productora de Brujxs, en la cabina con luz roja"),
-        ("gal-djbosque.jpg","Hikuri · bajo la carpa","Hikuri · under the tent","Hikuri, DJ de Brujxs, mezclando bajo la carpa"),
-        ("gal-azul.jpg","Azul profundo","Deep blue","Pista de baile en azul profundo en una fiesta de Brujxs"),
-      ],
-      vids=[], credit=None),
-]
+from galerias import RITUALES
 
 def rit_cards():
     out=[]
@@ -933,7 +806,7 @@ SHELL = f"""<!DOCTYPE html>
 <meta property="og:title" content="Brujxs Collective · Colectivo de DJs en Cuernavaca">
 <meta property="og:description" content="Colectivo de DJs de Cuernavaca, Morelos. Fiestas, raves y booking.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://brujxs.netlify.app/logo.png">
+<meta property="og:image" content="https://brujxs.mx/logo.png">
 {ORG_JSONLD}
 {EVENT_JSONLD}
 <style>
