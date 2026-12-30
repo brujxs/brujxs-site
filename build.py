@@ -200,7 +200,10 @@ def page(fname, title_es, title_en, desc, body):
 <meta property="og:title" content="{H.escape(title_es)}">
 <meta property="og:description" content="{H.escape(desc)}">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://brujxs.mx/logo.png">
+<meta property="og:image" content="https://brujxs.mx/{"brujo-flyer.jpg" if fname=="brujo.html" else "og-cover.jpg"}">
+<meta property="og:image:width" content="{"1121" if fname=="brujo.html" else "1200"}">
+<meta property="og:image:height" content="{"1400" if fname=="brujo.html" else "630"}">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:card" content="summary_large_image">
 {ORG_JSONLD}
 {EVENT_JSONLD if fname in ("inicio.html", "boletos.html") else ""}
@@ -282,7 +285,7 @@ landing = f'''<header class="hero">
   {HERO_SKY}
   <canvas id="aq" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none" aria-hidden="true"></canvas>
   <div class="hero-in">
-    <p class="kicker">{b("Colectivo de DJs y música electrónica — Cuernavaca · Tepoztlán · México",
+    <p class="kicker">{b("Colectivo de artistas y música electrónica — Cuernavaca · Tepoztlán · México",
                          "artist collective & electronic music — Cuernavaca · Tepoztlán · Mexico")}</p>
     <h1 class="logo-h"><img src="logo.png" alt="BRUJXS COLLECTIVE" width="2170" height="725"></h1>
     <p class="tagline">Rituals for a new generation</p>
@@ -297,7 +300,7 @@ landing = f'''<header class="hero">
 <section id="vision">
   <div class="in">
     <h2>{b("El aquelarre", "The coven")}</h2>
-    <p class="lead">{b("Somos un colectivo independiente de DJs y eventos de música electrónica: dancers y artistas visuales del norte de Morelos. Sin patrocinios, sin marcas: cada ritual se levanta con las manos del equipo, del atardecer al amanecer, y la pista cuida a la pista.",
+    <p class="lead">{b("Somos un colectivo independiente de artistas — DJs, dancers y artistas visuales — y eventos de música electrónica del norte de Morelos. Sin patrocinios, sin marcas: cada ritual se levanta con las manos del equipo, del atardecer al amanecer, y la pista cuida a la pista.",
                        "We are an independent collective of artists — DJs, dancers and visual artists — from northern Morelos, Mexico. No sponsors, no brands: every ritual is raised by the team's own hands, from sunset to sunrise, and the dancefloor takes care of the dancefloor.")}</p>
     <p class="mantra">{b("Manada · Fuego · Bosque · Música · Presencia",
                          "Pack · Fire · Forest · Music · Presence")}</p>
@@ -559,9 +562,10 @@ def ph(src, cap_es, cap_en, alt):
 
 from galerias import RITUALES
 
-def rit_cards():
+def rit_cards(upcoming=False):
     out=[]
     for r in RITUALES:
+        if bool(r.get("link")) != upcoming: continue
         href=r.get("link") or f"ritual-{r['slug']}.html"
         n=len(r["photos"]); nv=len(r.get("vids") or [])
         parts=[]
@@ -577,14 +581,39 @@ RITCARDS = f"""<section id="galeria" style="padding-top:20px">
   <div class="in">
     <h2>{b("Los rituales","The rituals")}</h2>
     <p class="lead">{b("Cada fiesta es un capítulo. Entra a su galería.","Every party is a chapter. Step into its gallery.")}</p>
-    <div class="rit-reel">
-      <video src="aq2-reel.mp4" poster="aq2-reel-poster.jpg" autoplay muted loop playsinline controls preload="metadata"></video>
-      <p class="reel-credit">Aquelarre II · {b("reel de","reel by")} <a class="lk" href="https://www.instagram.com/il_harryvidaurri" target="_blank" rel="noopener">Harry Vidaurri</a></p>
+    <style>
+      .rtabs{{display:flex;gap:10px;margin:18px 0 26px}}
+      .rtab{{font:inherit;letter-spacing:.08em;text-transform:uppercase;font-size:.85em;padding:10px 22px;border-radius:999px;cursor:pointer;background:transparent;color:#cfc6f5;border:1px solid rgba(152,135,239,.35)}}
+      .rtab.on{{background:rgba(152,135,239,.18);color:#fff;border-color:rgba(152,135,239,.8)}}
+    </style>
+    <div class="rtabs" role="tablist">
+      <button class="rtab on" id="rtab-fut" onclick="bxRT('fut')">{b("Próximos","Upcoming")}</button>
+      <button class="rtab" id="rtab-pas" onclick="bxRT('pas')">{b("Pasados","Past")}</button>
     </div>
-    <div class="rit-grid">
+    <div id="rit-fut">
+      <div class="rit-grid">
+{rit_cards(upcoming=True)}
+      </div>
+    </div>
+    <div id="rit-pas" hidden>
+      <div class="rit-reel">
+        <video src="aq2-reel.mp4" poster="aq2-reel-poster.jpg" autoplay muted loop playsinline controls preload="metadata"></video>
+        <p class="reel-credit">Aquelarre II · {b("reel de","reel by")} <a class="lk" href="https://www.instagram.com/il_harryvidaurri" target="_blank" rel="noopener">Harry Vidaurri</a></p>
+      </div>
+      <div class="rit-grid">
 {rit_cards()}
+      </div>
+      <p class="ph-credit">{b("El archivo crece conforme el equipo elige fotos de cada ritual.","The archive grows as the team picks photos from each ritual.")}</p>
     </div>
-    <p class="ph-credit">{b("El archivo crece conforme el equipo elige fotos de cada ritual.","The archive grows as the team picks photos from each ritual.")}</p>
+    <script>
+      function bxRT(t){{
+        document.getElementById('rit-fut').hidden = t!=='fut';
+        document.getElementById('rit-pas').hidden = t!=='pas';
+        document.getElementById('rtab-fut').classList.toggle('on', t==='fut');
+        document.getElementById('rtab-pas').classList.toggle('on', t==='pas');
+        var v=document.querySelector('#rit-pas video'); if(v) t==='pas' ? v.play() : v.pause();
+      }}
+    </script>
   </div>
 </section>"""
 
@@ -845,7 +874,7 @@ brujo = f"""<div class="page-head">
     <p class="lead">{b("Compra tu preventa aquí mismo, sin salir del sitio. Boletos oficiales vía Passline.",
                        "Buy your presale right here, without leaving the site. Official tickets via Passline.")}</p>
     <div style="border-radius:18px;overflow:hidden;border:1px solid rgba(152,135,239,.25);background:#0a0618">
-      <iframe src="https://www.passline.com/eventos/brujo-a-dream-techno-party" title="{b("Boletos de Brujo en Passline","Brujo tickets on Passline")}" style="width:100%;height:860px;border:0;display:block;background:#0a0618" loading="lazy" allow="payment"></iframe>
+      <iframe src="https://www.passline.com/eventos/brujo-a-dream-techno-party" title="Boletos Brujo — Passline" style="width:100%;height:860px;border:0;display:block;background:#0a0618" loading="lazy" allow="payment"></iframe>
     </div>
     <p class="tix-note" style="margin-top:12px">{b("¿No carga el módulo? Compra directo en","Module not loading? Buy directly on")} <a class="lk" href="https://www.passline.com/eventos/brujo-a-dream-techno-party">Passline</a>.</p>
     <img src="brujo-lineup.jpg" alt="Line-up de Brujo: Jacky, Hikur, Zagal, Ponna, Emix, Poison y Zhao" loading="lazy" style="width:100%;max-width:640px;display:block;margin:34px auto 0;border-radius:18px;border:1px solid rgba(152,135,239,.22)">
@@ -854,7 +883,7 @@ brujo = f"""<div class="page-head">
 
 PAGES = [
     ("inicio.html", "Brujxs Collective · Colectivo de artistas en Cuernavaca", "Brujxs Collective · artist collective in Cuernavaca",
-     "Colectivo de DJs de Cuernavaca, Morelos. Fiestas de techno, tech house y psytrance, raves en el bosque y booking de DJs en Morelos y CDMX.", landing),
+     "Colectivo de artistas de Cuernavaca, Morelos. Fiestas de techno, tech house y psytrance, raves en el bosque y booking de DJs en Morelos y CDMX.", landing),
     ("manifiesto.html", "Manifiesto | Brujxs Collective · Cuernavaca", "Manifesto | Brujxs Collective",
      "Metas, visión y el Decreto del Bosque de Brujxs Collective, colectivo de música electrónica de Cuernavaca, Morelos.", manifiesto),
     ("manada.html", "DJs de techno en Cuernavaca | Brujxs Collective", "Techno DJs in Cuernavaca | Brujxs Collective",
@@ -877,12 +906,15 @@ SHELL = f"""<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Brujxs Collective · Colectivo de artistas en Cuernavaca</title>
-<meta name="description" content="Colectivo de DJs de Cuernavaca, Morelos. Fiestas de techno, tech house y psytrance, raves en el bosque y booking de DJs en Morelos y CDMX.">
+<meta name="description" content="Colectivo de artistas de Cuernavaca, Morelos. Fiestas de techno, tech house y psytrance, raves en el bosque y booking de DJs en Morelos y CDMX.">
 <meta property="og:site_name" content="Brujxs Collective">
 <meta property="og:title" content="Brujxs Collective · Colectivo de artistas en Cuernavaca">
-<meta property="og:description" content="Colectivo de DJs de Cuernavaca, Morelos. Fiestas, raves y booking.">
+<meta property="og:description" content="Colectivo de artistas de Cuernavaca, Morelos. Fiestas, raves y booking.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://brujxs.mx/logo.png">
+<meta property="og:image" content="https://brujxs.mx/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 {ORG_JSONLD}
 {EVENT_JSONLD}
 <style>
