@@ -875,9 +875,36 @@ brujo = f"""<div class="page-head">
     <h2>{b("Boletos","Tickets")}</h2>
     <p class="lead">{b("Compra tu preventa aquí mismo, sin salir del sitio. Boletos oficiales vía Passline.",
                        "Buy your presale right here, without leaving the site. Official tickets via Passline.")}</p>
-    <div style="border-radius:18px;overflow:hidden;border:1px solid rgba(152,135,239,.25);background:#0a0618">
-      <iframe src="https://www.passline.com/eventos/brujo-a-dream-techno-party" title="Boletos Brujo — Passline" style="width:100%;height:860px;border:0;display:block;background:#0a0618" loading="lazy" allow="payment"></iframe>
+    <link rel="preconnect" href="https://www.passline.com">
+    <link rel="dns-prefetch" href="https://www.passline.com">
+    <div id="pl-box" style="position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(152,135,239,.25);background:#0a0618;min-height:860px">
+      <div id="pl-skel" style="position:absolute;inset:0;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;color:#9887ef;font-size:15px;letter-spacing:.08em">
+        <span style="width:34px;height:34px;border:3px solid rgba(152,135,239,.25);border-top-color:#9887ef;border-radius:50%;animation:plspin 1s linear infinite"></span>
+        {b("Cargando boletos…","Loading tickets…")}
+      </div>
+      <style>@keyframes plspin{{to{{transform:rotate(360deg)}}}}</style>
     </div>
+    <script>
+    (function(){{
+      var box=document.getElementById('pl-box');
+      if(!box) return;
+      function mount(){{
+        if(box.dataset.on) return; box.dataset.on='1';
+        var f=document.createElement('iframe');
+        f.src='https://www.passline.com/eventos/brujo-a-dream-techno-party';
+        f.title='Boletos Brujo — Passline';
+        f.style.cssText='width:100%;height:860px;border:0;display:block;background:#0a0618;position:relative;z-index:1';
+        f.setAttribute('allow','payment');
+        f.onload=function(){{var sk=document.getElementById('pl-skel'); if(sk) sk.remove();}};
+        box.appendChild(f);
+      }}
+      if('IntersectionObserver' in window){{
+        var io=new IntersectionObserver(function(e){{ if(e[0].isIntersecting){{ mount(); io.disconnect(); }} }},{{rootMargin:'1200px'}});
+        io.observe(box);
+      }}
+      setTimeout(mount,2500);
+    }})();
+    </script>
     <p class="tix-note" style="margin-top:12px">{b("¿No carga el módulo? Compra directo en","Module not loading? Buy directly on")} <a class="lk" href="https://www.passline.com/eventos/brujo-a-dream-techno-party">Passline</a>.</p>
     <img src="brujo-lineup.jpg" alt="Line-up de Brujo: Jacky, Hikur, Zagal, Ponna, Emix, Poison y Zhao" loading="lazy" style="width:100%;max-width:640px;display:block;margin:34px auto 0;border-radius:18px;border:1px solid rgba(152,135,239,.22)">
   </div>
