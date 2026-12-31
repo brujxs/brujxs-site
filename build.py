@@ -272,8 +272,8 @@ landing = f'''<header class="hero">
   <div class="hero-in">
     <p style="margin:0 0 12vh"><a class="col-cta bx-cta-hero" href="rituales.html">{b("Próximos rituales","Upcoming rituals")}</a></p>
     <h1 class="logo-h"><img src="logo.png" alt="BRUJXS COLLECTIVE" width="2170" height="725"></h1>
-    <p class="kicker" style="margin-top:16px">{b("artistas y música electrónica — Morelos · México",
-                         "artists & electronic music — Morelos · Mexico")}</p>
+    <p class="kicker" style="margin-top:16px">{b("Colectivo de artistas y música electrónica — Morelos · México",
+                         "artist collective & electronic music — Morelos · Mexico")}</p>
     <p class="tagline">Rituals for a new generation</p>
     <div class="next-strip">
       <span class="lbl">{b("Próximo ritual", "Next ritual")}</span>
