@@ -69,8 +69,8 @@ function bxToggle() {
         <div><b>$150 <small>MXN</small></b><span><span class="es">Preventa</span><span class="en">Presale</span></span></div>
         <div><b>$200 <small>MXN</small></b><span><span class="es">Puerta</span><span class="en">Door</span></span></div>
       </div>
-      <p class="tix-note"><span class="es">La continuación de Electronic Woods I: el ritual vuelve al bosque, ahora del atardecer al amanecer. Dos escenarios, fuego ritual, performers, mapping y arte UV. La ubicación exacta se comparte con tu boleto.</span><span class="en">The continuation of Electronic Woods I: the ritual returns to the forest, now from sunset to sunrise. Two stages, ritual fire, performers, mapping and UV art. The exact location is shared with your ticket.</span></p>
-      <p class="tix-note"><span class="es">¿Cómo se vivió la primera? Mira la galería de</span><span class="en">How was the first one? See the gallery of</span> <a class="lk" href="ritual-electronic-jungle-2.html">Electronic Woods I</a>.</p>
+      <p class="tix-note"><span class="es">El ritual vuelve al bosque, ahora del atardecer al amanecer. Dos escenarios, fuego ritual, performers, mapping y arte UV. La ubicación exacta se comparte con tu boleto.</span><span class="en">The ritual returns to the forest, now from sunset to sunrise. Two stages, ritual fire, performers, mapping and UV art. The exact location is shared with your ticket.</span></p>
+      <p class="tix-note"><span class="es">¿Cómo se vive una fiesta en el bosque? Mira la galería de</span><span class="en">What's a forest party like? See the gallery of</span> <a class="lk" href="ritual-electronic-jungle-2.html">Electronic Jungle vol. 2</a>.</p>
       <a class="col-cta" id="ew-passline" href="boletos.html"><span class="es">Boletos — muy pronto en Passline</span><span class="en">Tickets — coming soon on Passline</span></a>
     </div>
   </div>
@@ -103,6 +103,13 @@ function bxToggle() {
       old.replaceWith(s);
     });
   }
+  function syncTop() {
+    try {
+      var pg = location.pathname.split("/").pop() || "inicio.html";
+      var q = pg === "inicio.html" ? "" : "?p=" + pg;
+      parent.history.replaceState(null, "", parent.location.pathname.replace(/[^/]*$/, "") + (q || "") + location.hash);
+    } catch (e) {}
+  }
   function swapTo(html, url, push) {
     var doc = new DOMParser().parseFromString(html, "text/html");
     document.title = doc.title;
@@ -118,6 +125,7 @@ function bxToggle() {
     added.forEach(runScripts);
     window.scrollTo(0, 0);
     if (push) history.pushState({ bx: 1 }, "", url);
+    syncTop();
   }
   function load(url, push) {
     fetch(url).then(function (r) { return r.ok ? r.text() : Promise.reject(); })
@@ -137,6 +145,7 @@ function bxToggle() {
   });
   window.addEventListener("popstate", function () { load(location.href, false); });
   history.replaceState({ bx: 1 }, "", location.href);
+  syncTop();
 })();
 
   (function(){

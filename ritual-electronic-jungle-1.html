@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Electronic Jungle · fotos | Brujxs Collective</title>
-<meta name="description" content="Galería de Electronic Jungle, fiesta de Brujxs Collective, colectivo de música electrónica de Cuernavaca.">
+<title>Electronic Jungle I · fotos | Brujxs Collective</title>
+<meta name="description" content="Galería de Electronic Jungle I, fiesta de Brujxs Collective, colectivo de música electrónica de Cuernavaca.">
 <meta property="og:site_name" content="Brujxs Collective">
-<meta property="og:title" content="Electronic Jungle · fotos | Brujxs Collective">
-<meta property="og:description" content="Galería de Electronic Jungle, fiesta de Brujxs Collective, colectivo de música electrónica de Cuernavaca.">
+<meta property="og:title" content="Electronic Jungle I · fotos | Brujxs Collective">
+<meta property="og:description" content="Galería de Electronic Jungle I, fiesta de Brujxs Collective, colectivo de música electrónica de Cuernavaca.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://brujxs.mx/og-cover.jpg">
 <meta property="og:image:width" content="1200">
@@ -60,7 +60,7 @@ function bxToggle() {
   </radialGradient>
 </defs></svg>
 <div class="page-head">
-  <h1>Electronic Jungle</h1>
+  <h1>Electronic Jungle I</h1>
   <p class="lead">27 jun 2025 — <span class="es">La selva electrónica.</span><span class="en">The electronic jungle.</span></p>
   <p><a class="lk" href="rituales.html"><span class="es">← Todos los rituales</span><span class="en">← All rituals</span></a></p>
 </div>
@@ -93,6 +93,13 @@ function bxToggle() {
       old.replaceWith(s);
     });
   }
+  function syncTop() {
+    try {
+      var pg = location.pathname.split("/").pop() || "inicio.html";
+      var q = pg === "inicio.html" ? "" : "?p=" + pg;
+      parent.history.replaceState(null, "", parent.location.pathname.replace(/[^/]*$/, "") + (q || "") + location.hash);
+    } catch (e) {}
+  }
   function swapTo(html, url, push) {
     var doc = new DOMParser().parseFromString(html, "text/html");
     document.title = doc.title;
@@ -108,6 +115,7 @@ function bxToggle() {
     added.forEach(runScripts);
     window.scrollTo(0, 0);
     if (push) history.pushState({ bx: 1 }, "", url);
+    syncTop();
   }
   function load(url, push) {
     fetch(url).then(function (r) { return r.ok ? r.text() : Promise.reject(); })
@@ -127,6 +135,7 @@ function bxToggle() {
   });
   window.addEventListener("popstate", function () { load(location.href, false); });
   history.replaceState({ bx: 1 }, "", location.href);
+  syncTop();
 })();
 
   (function(){

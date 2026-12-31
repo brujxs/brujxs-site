@@ -156,6 +156,13 @@ function bxToggle() {
       old.replaceWith(s);
     });
   }
+  function syncTop() {
+    try {
+      var pg = location.pathname.split("/").pop() || "inicio.html";
+      var q = pg === "inicio.html" ? "" : "?p=" + pg;
+      parent.history.replaceState(null, "", parent.location.pathname.replace(/[^/]*$/, "") + (q || "") + location.hash);
+    } catch (e) {}
+  }
   function swapTo(html, url, push) {
     var doc = new DOMParser().parseFromString(html, "text/html");
     document.title = doc.title;
@@ -171,6 +178,7 @@ function bxToggle() {
     added.forEach(runScripts);
     window.scrollTo(0, 0);
     if (push) history.pushState({ bx: 1 }, "", url);
+    syncTop();
   }
   function load(url, push) {
     fetch(url).then(function (r) { return r.ok ? r.text() : Promise.reject(); })
@@ -190,6 +198,7 @@ function bxToggle() {
   });
   window.addEventListener("popstate", function () { load(location.href, false); });
   history.replaceState({ bx: 1 }, "", location.href);
+  syncTop();
 })();
 
   (function(){

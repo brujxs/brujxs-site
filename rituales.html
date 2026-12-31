@@ -95,8 +95,8 @@ function bxToggle() {
           <img src="gal-calavera2.jpg" alt="Casa Calavera takeover — fiesta de Brujxs Collective" loading="lazy">
           <div class="ri"><h3>Casa Calavera takeover</h3><p>19 dic 2026 · Tepoztlán · 6 <span class="es">fotos</span><span class="en">photos</span> · 7 <span class="es">videos</span><span class="en">videos</span></p></div></a>
 <a class="rit" href="ritual-electronic-jungle-2.html">
-          <img src="ej2-3.jpg" alt="Electronic Woods I — fiesta de Brujxs Collective" loading="lazy">
-          <div class="ri"><h3>Electronic Woods I</h3><p>21 nov 2026 · 10 <span class="es">fotos</span><span class="en">photos</span> · 8 <span class="es">videos</span><span class="en">videos</span></p></div></a>
+          <img src="ej2-3.jpg" alt="Electronic Jungle vol. 2 — fiesta de Brujxs Collective" loading="lazy">
+          <div class="ri"><h3>Electronic Jungle vol. 2</h3><p>21 nov 2026 · 10 <span class="es">fotos</span><span class="en">photos</span> · 8 <span class="es">videos</span><span class="en">videos</span></p></div></a>
 <a class="rit" href="ritual-house-room-3.html">
           <img src="hr3d.jpg" alt="The House Room vol. 3 — fiesta de Brujxs Collective" loading="lazy">
           <div class="ri"><h3>The House Room vol. 3</h3><p>31 oct 2026 · Halloween · 2 <span class="es">fotos</span><span class="en">photos</span> · 6 <span class="es">videos</span><span class="en">videos</span></p></div></a>
@@ -119,8 +119,8 @@ function bxToggle() {
           <img src="gp-cover.jpg" alt="Guadaluparty — fiesta de Brujxs Collective" loading="lazy">
           <div class="ri"><h3>Guadaluparty</h3><p>12 dic 2025 · 5 <span class="es">videos</span><span class="en">videos</span></p></div></a>
 <a class="rit" href="ritual-electronic-jungle-1.html">
-          <img src="ej1-cover.jpg" alt="Electronic Jungle — fiesta de Brujxs Collective" loading="lazy">
-          <div class="ri"><h3>Electronic Jungle</h3><p>27 jun 2025 · 4 <span class="es">videos</span><span class="en">videos</span></p></div></a>
+          <img src="ej1-cover.jpg" alt="Electronic Jungle I — fiesta de Brujxs Collective" loading="lazy">
+          <div class="ri"><h3>Electronic Jungle I</h3><p>27 jun 2025 · 4 <span class="es">videos</span><span class="en">videos</span></p></div></a>
 <a class="rit" href="ritual-dancers.html">
           <img src="gal-dancer1.jpg" alt="Sesión · Dancers — fiesta de Brujxs Collective" loading="lazy">
           <div class="ri"><h3>Sesión · Dancers</h3><p>por Gabriel Rozycki · 6 <span class="es">fotos</span><span class="en">photos</span></p></div></a>
@@ -170,6 +170,13 @@ function bxToggle() {
       old.replaceWith(s);
     });
   }
+  function syncTop() {
+    try {
+      var pg = location.pathname.split("/").pop() || "inicio.html";
+      var q = pg === "inicio.html" ? "" : "?p=" + pg;
+      parent.history.replaceState(null, "", parent.location.pathname.replace(/[^/]*$/, "") + (q || "") + location.hash);
+    } catch (e) {}
+  }
   function swapTo(html, url, push) {
     var doc = new DOMParser().parseFromString(html, "text/html");
     document.title = doc.title;
@@ -185,6 +192,7 @@ function bxToggle() {
     added.forEach(runScripts);
     window.scrollTo(0, 0);
     if (push) history.pushState({ bx: 1 }, "", url);
+    syncTop();
   }
   function load(url, push) {
     fetch(url).then(function (r) { return r.ok ? r.text() : Promise.reject(); })
@@ -204,6 +212,7 @@ function bxToggle() {
   });
   window.addEventListener("popstate", function () { load(location.href, false); });
   history.replaceState({ bx: 1 }, "", location.href);
+  syncTop();
 })();
 
   (function(){

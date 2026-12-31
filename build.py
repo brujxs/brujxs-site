@@ -74,6 +74,13 @@ PJAX = """<script id="bx-pjax">
       old.replaceWith(s);
     });
   }
+  function syncTop() {
+    try {
+      var pg = location.pathname.split("/").pop() || "inicio.html";
+      var q = pg === "inicio.html" ? "" : "?p=" + pg;
+      parent.history.replaceState(null, "", parent.location.pathname.replace(/[^/]*$/, "") + (q || "") + location.hash);
+    } catch (e) {}
+  }
   function swapTo(html, url, push) {
     var doc = new DOMParser().parseFromString(html, "text/html");
     document.title = doc.title;
@@ -89,6 +96,7 @@ PJAX = """<script id="bx-pjax">
     added.forEach(runScripts);
     window.scrollTo(0, 0);
     if (push) history.pushState({ bx: 1 }, "", url);
+    syncTop();
   }
   function load(url, push) {
     fetch(url).then(function (r) { return r.ok ? r.text() : Promise.reject(); })
@@ -108,6 +116,7 @@ PJAX = """<script id="bx-pjax">
   });
   window.addEventListener("popstate", function () { load(location.href, false); });
   history.replaceState({ bx: 1 }, "", location.href);
+  syncTop();
 })();
 
   (function(){
@@ -892,9 +901,9 @@ ew = f"""<section style="padding-top:90px">
         <div><b>$150 <small>MXN</small></b><span>{b("Preventa","Presale")}</span></div>
         <div><b>$200 <small>MXN</small></b><span>{b("Puerta","Door")}</span></div>
       </div>
-      <p class="tix-note">{b("La continuación de Electronic Woods I: el ritual vuelve al bosque, ahora del atardecer al amanecer. Dos escenarios, fuego ritual, performers, mapping y arte UV. La ubicación exacta se comparte con tu boleto.",
-                             "The continuation of Electronic Woods I: the ritual returns to the forest, now from sunset to sunrise. Two stages, ritual fire, performers, mapping and UV art. The exact location is shared with your ticket.")}</p>
-      <p class="tix-note">{b("¿Cómo se vivió la primera? Mira la galería de","How was the first one? See the gallery of")} <a class="lk" href="ritual-electronic-jungle-2.html">Electronic Woods I</a>.</p>
+      <p class="tix-note">{b("El ritual vuelve al bosque, ahora del atardecer al amanecer. Dos escenarios, fuego ritual, performers, mapping y arte UV. La ubicación exacta se comparte con tu boleto.",
+                             "The ritual returns to the forest, now from sunset to sunrise. Two stages, ritual fire, performers, mapping and UV art. The exact location is shared with your ticket.")}</p>
+      <p class="tix-note">{b("¿Cómo se vive una fiesta en el bosque? Mira la galería de","What's a forest party like? See the gallery of")} <a class="lk" href="ritual-electronic-jungle-2.html">Electronic Jungle vol. 2</a>.</p>
       <a class="col-cta" id="ew-passline" href="boletos.html">{b("Boletos — muy pronto en Passline","Tickets — coming soon on Passline")}</a>
     </div>
   </div>
