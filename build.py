@@ -164,7 +164,7 @@ MIXDOCK = ""
 ORG_JSONLD = """<script type="application/ld+json">
 {"@context":"https://schema.org","@type":"PerformingGroup",
 "name":"Brujxs Collective",
-"description":"Brujxs Collective es un colectivo de artistas y organizador de eventos de m\u00fasica electr\u00f3nica en Cuernavaca, Morelos. Lo integran talentos de la escena local y organiza fiestas, raves y eventos privados.",
+"description":"Brujxs Collective es un colectivo de artistas y organizador de eventos de m\u00fasica electr\u00f3nica en Morelos, Morelos. Lo integran talentos de la escena local y organiza fiestas, raves y eventos privados.",
 "genre":["Techno","Tech House","Psytrance"],
 "areaServed":["Cuernavaca","Morelos","Ciudad de M\u00e9xico"],
 "url":"https://brujxs.mx/",
@@ -475,15 +475,15 @@ SIG = '''<div class="sig" aria-hidden="true"><svg width="70" height="70" viewBox
   <circle cx="35" cy="35" r="2.5" fill="currentColor" stroke="none"/></svg></div>'''
 
 def member(name, role_es, role_en, pic=None, links=()):
-    img = f'<img class="pic" src="{pic}" alt="{name} \u00b7 Brujxs Collective, colectivo de artistas en Cuernavaca" loading="lazy">' if pic else SIG
+    img = f'<img class="pic" src="{pic}" alt="{name} \u00b7 Brujxs Collective, colectivo de artistas de Morelos" loading="lazy">' if pic else SIG
     lks = "".join(f'<a class="lk" href="{href}">{label}</a>' for label, href in links)
     lks = f'<div class="links">{lks}</div>' if lks else ""
     return f'''<li class="member">{img}<div class="mi"><h3>{name}</h3><p class="role">{b(role_es, role_en)}</p>{lks}</div></li>'''
 
 manada = f'''<div class="page-head">
   <h1>{b("El equipo", "The team")}</h1>
-  <p class="lead">{b("Brujxs Collective es un colectivo de artistas y organizador de eventos de música electrónica en Cuernavaca, Morelos. Lo integran talentos de la escena local: DJs, performers, arte y producción.",
-                     "Brujxs Collective is a artist collective and electronic music event organizer in Cuernavaca, Morelos. Local scene talent: DJs, performers, art and production.")}</p>
+  <p class="lead">{b("Brujxs Collective es un colectivo de artistas y organizador de eventos de música electrónica en Morelos, Morelos. Lo integran talentos de la escena local: DJs, performers, arte y producción.",
+                     "Brujxs Collective is a artist collective and electronic music event organizer in Morelos, Morelos. Local scene talent: DJs, performers, art and production.")}</p>
 </div>
 
 <section id="colectivo" style="padding-top:30px">
@@ -766,7 +766,7 @@ merch = f'''<div class="page-head">
     </div>
     <img class="col-merch" src="col-merch.jpg" alt="Brujxs Collection — black tees fresh off the press" loading="lazy">
     <div class="merch-shoot">
-      <img src="merch-1.jpg" alt="Playera y gorra Brujxs Collection en el bosque — ropa del colectivo de artistas de Cuernavaca" loading="lazy">
+      <img src="merch-1.jpg" alt="Playera y gorra Brujxs Collection en el bosque — ropa del colectivo de artistas de Morelos" loading="lazy">
       <img src="merch-2.jpg" alt="Gorra trucker negra con el logo Brujxs — merch del colectivo" loading="lazy">
       <img src="merch-3.jpg" alt="Gorra Brujxs vista desde atrás, trenza azul en el bosque" loading="lazy">
       <img src="merch-4.jpg" alt="Playeras y pósters Brujxs del lobo — merch del colectivo de Cuernavaca" loading="lazy">
@@ -893,8 +893,8 @@ ew = f"""<section style="padding-top:90px">
 </section>"""
 
 PAGES = [
-    ("inicio.html", "Brujxs Collective · Colectivo de artistas en Cuernavaca", "Brujxs Collective · artist collective in Cuernavaca",
-     "Colectivo de artistas de Cuernavaca, Morelos. Fiestas de techno, tech house y psytrance, raves en el bosque y booking de DJs en Morelos y CDMX.", landing),
+    ("inicio.html", "Brujxs Collective · Colectivo de artistas de Morelos", "Brujxs Collective · artist collective in Morelos",
+     "Colectivo de artistas de Morelos, Morelos. Fiestas de techno, tech house y psytrance, raves en el bosque y booking de DJs en Morelos y CDMX.", landing),
     ("manifiesto.html", "Manifiesto | Brujxs Collective · Cuernavaca", "Manifesto | Brujxs Collective",
      "Metas, visión y el Decreto del Bosque de Brujxs Collective, colectivo de música electrónica de Cuernavaca, Morelos.", manifiesto),
     ("manada.html", "DJs de techno en Cuernavaca | Brujxs Collective", "Techno DJs in Cuernavaca | Brujxs Collective",
@@ -904,7 +904,7 @@ PAGES = [
     ("radio.html", "Sets de techno para escuchar | Brujxs Radio", "Techno sets to listen to | Brujxs Radio",
      "Sets de techno, tech house y psytrance de lxs DJs de Brujxs Collective, colectivo de música electrónica de Cuernavaca.", radio),
     ("merch.html", "Merch | Brujxs Collective · Cuernavaca", "Merch | Brujxs Collective",
-     "Brujxs Collection — la ropa del colectivo de artistas de Cuernavaca. Ropa para almas libres.", merch),
+     "Brujxs Collection — la ropa del colectivo de artistas de Morelos. Ropa para almas libres.", merch),
     ("boletos.html", "Electronic Woods · Rave en el bosque cerca de CDMX", "Electronic Woods · Forest rave near CDMX",
      "Electronic Woods: fiesta de música electrónica de Brujxs Collective en el bosque, Cuernavaca, Morelos. Sábado 20 de febrero, del atardecer al amanecer. Preventa $150.", boletos + BOOKING),
     ("ew.html", "Electronic Woods II · Rave en el bosque | Brujxs Collective", "Electronic Woods II · Forest rave | Brujxs Collective",
@@ -918,11 +918,11 @@ SHELL = f"""<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Brujxs Collective · Colectivo de artistas en Cuernavaca</title>
-<meta name="description" content="Colectivo de artistas de Cuernavaca, Morelos. Fiestas de techno, tech house y psytrance, raves en el bosque y booking de DJs en Morelos y CDMX.">
+<title>Brujxs Collective · Colectivo de artistas de Morelos</title>
+<meta name="description" content="Colectivo de artistas de Morelos, Morelos. Fiestas de techno, tech house y psytrance, raves en el bosque y booking de DJs en Morelos y CDMX.">
 <meta property="og:site_name" content="Brujxs Collective">
-<meta property="og:title" content="Brujxs Collective · Colectivo de artistas en Cuernavaca">
-<meta property="og:description" content="Colectivo de artistas de Cuernavaca, Morelos. Fiestas, raves y booking.">
+<meta property="og:title" content="Brujxs Collective · Colectivo de artistas de Morelos">
+<meta property="og:description" content="Colectivo de artistas de Morelos, Morelos. Fiestas, raves y booking.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://brujxs.mx/og-cover.jpg">
 <meta property="og:image:width" content="1200">
