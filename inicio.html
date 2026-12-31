@@ -85,6 +85,14 @@ function bxToggle() {
   <radialGradient id="sun" cx="50%" cy="100%">
     <stop offset="0%" stop-color="#ffe9c4"/><stop offset="60%" stop-color="#f5a35c"/><stop offset="100%" stop-color="#d9754a" stop-opacity="0"/>
   </radialGradient>
+  <radialGradient id="eclipseglow" cx="50%" cy="50%">
+    <stop offset="38%" stop-color="#ff9a3c" stop-opacity="0"/>
+    <stop offset="46%" stop-color="#ffb84d" stop-opacity=".5"/>
+    <stop offset="50%" stop-color="#ffe9c4" stop-opacity=".95"/>
+    <stop offset="54%" stop-color="#ff9a3c" stop-opacity=".4"/>
+    <stop offset="72%" stop-color="#e24d8b" stop-opacity=".1"/>
+    <stop offset="100%" stop-color="#e24d8b" stop-opacity="0"/>
+  </radialGradient>
 </defs></svg>
 <header class="hero">
   <img class="hero-bg" src="woods-pano.jpg" alt="" aria-hidden="true">
@@ -101,7 +109,11 @@ function bxToggle() {
       <circle class="st" style="animation-delay:2.6s" cx="170" cy="180" r="1"/><circle class="st" style="animation-delay:.4s" cx="1240" cy="260" r="1.2"/>
     </g>
     <g class="moong" transform="translate(720,230)">
-      <image href="emblema.png" x="-165" y="-165" width="330" height="330"/>
+      <circle r="190" fill="url(#eclipseglow)"/>
+      <circle r="96" fill="#060312"/>
+      <circle r="97" fill="none" stroke="#ffb366" stroke-width="7" opacity=".3"/>
+      <circle r="96.5" fill="none" stroke="#ffeccb" stroke-width="2.4" opacity=".95"/>
+      <circle r="96.5" fill="none" stroke="#fff6e6" stroke-width="1" opacity=".9"/>
     </g>
     <ellipse cx="400" cy="760" rx="480" ry="60" fill="#9887ef" opacity=".06"/>
     <ellipse cx="1000" cy="800" rx="520" ry="70" fill="#338ced" opacity=".05"/>
