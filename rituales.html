@@ -139,13 +139,13 @@ function bxToggle() {
       <p class="ph-credit"><span class="es">El archivo crece conforme el equipo elige fotos de cada ritual.</span><span class="en">The archive grows as the team picks photos from each ritual.</span></p>
     </div>
     <script>
-      function bxRT(t){
+      window.bxRT = function(t){
         document.getElementById('rit-fut').hidden = t!=='fut';
         document.getElementById('rit-pas').hidden = t!=='pas';
         document.getElementById('rtab-fut').classList.toggle('on', t==='fut');
         document.getElementById('rtab-pas').classList.toggle('on', t==='pas');
         var v=document.querySelector('#rit-pas video'); if(v) t==='pas' ? v.play() : v.pause();
-      }
+      };
     </script>
   </div>
 </section>

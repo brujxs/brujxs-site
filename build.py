@@ -592,13 +592,13 @@ RITCARDS = f"""<section id="galeria" style="padding-top:20px">
       <p class="ph-credit">{b("El archivo crece conforme el equipo elige fotos de cada ritual.","The archive grows as the team picks photos from each ritual.")}</p>
     </div>
     <script>
-      function bxRT(t){{
+      window.bxRT = function(t){{
         document.getElementById('rit-fut').hidden = t!=='fut';
         document.getElementById('rit-pas').hidden = t!=='pas';
         document.getElementById('rtab-fut').classList.toggle('on', t==='fut');
         document.getElementById('rtab-pas').classList.toggle('on', t==='pas');
         var v=document.querySelector('#rit-pas video'); if(v) t==='pas' ? v.play() : v.pause();
-      }}
+      }};
     </script>
   </div>
 </section>"""
