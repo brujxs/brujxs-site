@@ -17,7 +17,7 @@ h2{font-size:clamp(20px,3.4vw,30px);letter-spacing:.06em;margin:0 0 10px}
 .lead{color:var(--dim);max-width:62ch;margin:0 0 36px}
 @keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
 @keyframes flick{0%,100%{transform:scaleY(1) skewX(0deg)}40%{transform:scaleY(1.07) skewX(-2deg)}70%{transform:scaleY(.95) skewX(2deg)}}
-@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-14px) rotate(-2deg)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 /* ===== NAV / TABS ===== */
