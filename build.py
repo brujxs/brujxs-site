@@ -259,6 +259,35 @@ HERO_SKY = '''<svg class="sky" viewBox="0 0 1440 900" preserveAspectRatio="xMidY
       <circle class="st" style="animation-delay:1.1s" cx="1060" cy="150" r="1.1"/><circle class="st" style="animation-delay:3.4s" cx="780" cy="90" r="1"/>
       <circle class="st" style="animation-delay:2.6s" cx="170" cy="180" r="1"/><circle class="st" style="animation-delay:.4s" cx="1240" cy="260" r="1.2"/>
     </g>
+    <g class="moong" transform="translate(1080,250)">
+      <circle r="185" fill="#efeff4" opacity=".035"/>
+      <circle r="148" fill="#efeff4" opacity=".05"/>
+      <circle r="115" fill="#c9bcff" opacity=".09"/>
+      <circle r="90" fill="url(#moon)"/>
+      <g fill="#b9b0e0" opacity=".5">
+        <circle cx="-32" cy="-16" r="12"/>
+        <circle cx="16" cy="-40" r="7"/>
+        <circle cx="36" cy="12" r="14"/>
+        <circle cx="-6" cy="38" r="8"/>
+        <circle cx="-48" cy="24" r="5"/>
+        <circle cx="54" cy="-22" r="4"/>
+        <circle cx="8" cy="4" r="5" opacity=".7"/>
+      </g>
+      <circle r="90" fill="url(#moonshade)"/>
+      <circle r="106" fill="none" stroke="#efeff4" stroke-width="1" opacity=".3"/>
+      <line x1="0" y1="-118" x2="0" y2="-96" stroke="#efeff4" stroke-width="1.4" opacity=".5"/>
+      <circle cy="-107" r="2" fill="#efeff4" opacity=".6"/>
+      <g class="witch" fill="#0d0820" stroke="#0d0820" transform="translate(-34,-6) scale(1.15)">
+        <line x1="-38" y1="16" x2="40" y2="-4" stroke-width="3" stroke-linecap="round"/>
+        <line x1="-38" y1="16" x2="-52" y2="8" stroke-width="2"/>
+        <line x1="-38" y1="16" x2="-54" y2="16" stroke-width="2"/>
+        <line x1="-38" y1="16" x2="-52" y2="24" stroke-width="2"/>
+        <path d="M-10 12 Q-18 2 -8 -10 Q0 -16 6 -12 Q2 -4 4 2 Q14 -2 26 2 Q14 8 4 8 Q-2 12 -10 12 Z" stroke="none"/>
+        <circle cx="9" cy="-16" r="4.5" stroke="none"/>
+        <path d="M2 -18 L18 -22 L10 -34 Z" stroke="none"/>
+        <line x1="0" y1="-17" x2="20" y2="-21" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </g>
     <g class="moong" transform="translate(720,230)">
       <image href="emblema.png" x="-120" y="-120" width="240" height="240"/>
     </g>
