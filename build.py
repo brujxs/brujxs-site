@@ -76,8 +76,8 @@ PJAX = """<script id="bx-pjax">
   }
   function syncTop() {
     try {
-      var pg = location.pathname.split("/").pop() || "inicio.html";
-      var q = pg === "inicio.html" ? "" : "?p=" + pg;
+      var pg = (location.pathname.split("/").pop() || "inicio").replace(/\\.html$/, "") || "inicio";
+      var q = (pg === "inicio" || pg === "index") ? "" : "?p=" + pg;
       parent.history.replaceState(null, "", parent.location.pathname.replace(/[^/]*$/, "") + (q || "") + location.hash);
     } catch (e) {}
   }
@@ -110,7 +110,7 @@ PJAX = """<script id="bx-pjax">
     var href = a.getAttribute("href") || "";
     if (href.charAt(0) === "#") return;
     if (a.hostname !== location.hostname) { a.target = "_blank"; a.rel = "noopener"; return; }
-    if (!/(\\.html$|\\/$)/.test(a.pathname)) return;
+    if (!/(\\.html$|\\/$|^\\/[a-z0-9-]+$)/.test(a.pathname)) return;
     e.preventDefault();
     load(a.href, true);
   });
@@ -935,7 +935,7 @@ html,body{{margin:0;padding:0;height:100%;background:#0a0618}}
 <script>
 (function(){{
   var p = new URLSearchParams(location.search).get("p");
-  if (p && /^[a-z0-9-]+\\.html$/.test(p)) document.getElementById("stage").src = p + location.hash;
+  if (p && /^[a-z0-9-]+(\\.html)?$/.test(p)) document.getElementById("stage").src = p + location.hash;
 }})();
 </script>
 {MIXDOCK}

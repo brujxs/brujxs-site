@@ -51,7 +51,7 @@ html,body{margin:0;padding:0;height:100%;background:#0a0618}
 <script>
 (function(){
   var p = new URLSearchParams(location.search).get("p");
-  if (p && /^[a-z0-9-]+\.html$/.test(p)) document.getElementById("stage").src = p + location.hash;
+  if (p && /^[a-z0-9-]+(\.html)?$/.test(p)) document.getElementById("stage").src = p + location.hash;
 })();
 </script>
 

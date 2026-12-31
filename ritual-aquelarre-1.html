@@ -95,8 +95,8 @@ function bxToggle() {
   }
   function syncTop() {
     try {
-      var pg = location.pathname.split("/").pop() || "inicio.html";
-      var q = pg === "inicio.html" ? "" : "?p=" + pg;
+      var pg = (location.pathname.split("/").pop() || "inicio").replace(/\.html$/, "") || "inicio";
+      var q = (pg === "inicio" || pg === "index") ? "" : "?p=" + pg;
       parent.history.replaceState(null, "", parent.location.pathname.replace(/[^/]*$/, "") + (q || "") + location.hash);
     } catch (e) {}
   }
@@ -129,7 +129,7 @@ function bxToggle() {
     var href = a.getAttribute("href") || "";
     if (href.charAt(0) === "#") return;
     if (a.hostname !== location.hostname) { a.target = "_blank"; a.rel = "noopener"; return; }
-    if (!/(\.html$|\/$)/.test(a.pathname)) return;
+    if (!/(\.html$|\/$|^\/[a-z0-9-]+$)/.test(a.pathname)) return;
     e.preventDefault();
     load(a.href, true);
   });
