@@ -259,13 +259,7 @@ HERO_SKY = '''<svg class="sky" viewBox="0 0 1440 900" preserveAspectRatio="xMidY
       <circle class="st" style="animation-delay:1.1s" cx="1060" cy="150" r="1.1"/><circle class="st" style="animation-delay:3.4s" cx="780" cy="90" r="1"/>
       <circle class="st" style="animation-delay:2.6s" cx="170" cy="180" r="1"/><circle class="st" style="animation-delay:.4s" cx="1240" cy="260" r="1.2"/>
     </g>
-    <g class="wpos" transform="translate(1040,170)">
-      <g class="witch" fill="#d9d2ff" opacity=".9" font-family="UnifrakturMaguntia, serif" text-anchor="middle">
-        <text y="0" font-size="40">Wouldst thou like</text>
-        <text y="48" font-size="40">to dance deliciously?</text>
-      </g>
-    </g>
-    <ellipse cx="400" cy="760" rx="480" ry="60" fill="#9887ef" opacity=".06"/>
+         <ellipse cx="400" cy="760" rx="480" ry="60" fill="#9887ef" opacity=".06"/>
     <ellipse cx="1000" cy="800" rx="520" ry="70" fill="#338ced" opacity=".05"/>
     <path d="M0 900 L0 780 L40 700 L80 780 L110 720 L150 790 L190 690 L230 785 L270 730 L300 790 L340 680 L385 785 L420 735 L455 790 L500 700 L545 788 L580 740 L615 790 L660 695 L705 786 L740 730 L775 790 L820 685 L865 786 L900 738 L935 790 L980 700 L1025 788 L1060 735 L1095 790 L1140 690 L1185 786 L1220 730 L1255 790 L1300 695 L1345 788 L1380 740 L1440 780 L1440 900 Z" fill="#120b26" opacity=".85"/>
     <path d="M0 900 L0 840 L60 740 L120 845 L170 770 L220 850 L280 735 L340 848 L395 780 L450 852 L510 745 L570 850 L625 785 L680 853 L740 740 L800 850 L855 780 L910 852 L970 748 L1030 851 L1085 782 L1140 853 L1200 742 L1260 850 L1315 785 L1370 852 L1440 800 L1440 900 Z" fill="#0a0618"/>
@@ -276,10 +270,10 @@ landing = f'''<header class="hero">
   {HERO_SKY}
   <canvas id="aq" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none" aria-hidden="true"></canvas>
   <div class="hero-in">
-    <p class="kicker">{b("Colectivo de artistas y música electrónica — Morelos · México",
-                         "artist collective & electronic music — Morelos · Mexico")}</p>
-    <p style="margin:0 0 26px"><a class="col-cta" href="rituales.html">{b("Próximos eventos","Upcoming events")}</a></p>
+    <p style="margin:0 0 30px"><a class="col-cta bx-gothic" href="rituales.html">Wouldst thou like to dance deliciously?</a></p>
     <h1 class="logo-h"><img src="logo.png" alt="BRUJXS COLLECTIVE" width="2170" height="725"></h1>
+    <p class="kicker" style="margin-top:16px">{b("artistas y música electrónica — Morelos · México",
+                         "artists & electronic music — Morelos · Mexico")}</p>
     <p class="tagline">Rituals for a new generation</p>
     <div class="next-strip">
       <span class="lbl">{b("Próximo ritual", "Next ritual")}</span>
