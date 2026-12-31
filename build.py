@@ -31,8 +31,8 @@ DEFS = '''<svg width="0" height="0" aria-hidden="true"><defs>
 TABS = [
     ("inicio.html", "Inicio", "Home"),
     ("rituales.html", "Rituales", "Rituals"),
-    ("manifiesto.html", "Manifiesto", "Manifesto"),
     ("manada.html", "El equipo", "The team"),
+    ("manifiesto.html", "Manifiesto", "Manifesto"),
     ("radio.html", "Radio", "Radio"),
     ("merch.html", "Merch", "Merch"),
     ("boletos.html", "Boletos", "Tickets"),
