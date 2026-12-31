@@ -39,7 +39,7 @@ RITUALES = [
       desc_es="El primer Aquelarre: la noche que encendió la tradición.",
       desc_en="The first Aquelarre: the night that started the tradition.",
       photos=[
-        ("aq1-03.jpg","Ponna en el aro","Ponna in the ring","Ponna al centro del aro de neon en Aquelarre I de Brujxs"),
+        ("aq1-03.jpg","Raukko en cabina","Raukko in the booth","Raukko en la cabina bajo el aro de neon en Aquelarre I de Brujxs"),
         ("aq1-01.jpg","Arkaos en los decks","Arkaos on the decks","Arkaos mezclando bajo el neon rojo en Aquelarre I"),
         ("aq1-02.jpg","Manos al mixer","Hands on the mixer","Detalle de manos en el mixer Pioneer DJ, Aquelarre I"),
         ("aq1-04.jpg","Latigos de luz","Light whips","Performer con latigos de luz LED en Aquelarre I"),
@@ -49,7 +49,7 @@ RITUALES = [
         ("aq1-08.jpg","Performance en azul","Performance in blue","Performer de azul bailando en Aquelarre I"),
         ("aq1-09.jpg","El ritual","The ritual","Performers enmascarados en el ritual de Aquelarre I"),
         ("aq1-10.jpg","El arco de luz","The arc of light","Danza con arcos de luz en Aquelarre I"),
-        ("aq1-11.jpg","B2B entre brujxs","Brujxs b2b","Ponna y Arkaos mezclando back to back en Aquelarre I"),
+        ("aq1-11.jpg","B2B Raukko y Pona","B2B Raukko & Pona","Raukko y Pona en b2b durante Aquelarre I de Brujxs"),
         ("aq1-12.jpg","Entre humo y mascara","Smoke and mask","Mascara dorada entre humo en Aquelarre I"),
       ],
       vids=["aq1-vid1.mp4","aq1-vid2.mp4","aq1-vid3.mp4","aq1-vid4.mp4","aq1-vid5.mp4"],
