@@ -215,4 +215,4 @@ html[lang="en"] .es{display:none!important}
 #bx-mb .mi h3{margin:0 0 8px;font-size:22px}
 #bx-mb .mi .role{color:var(--dim);line-height:1.55}
 
-.bx-gothic{font-family:"UnifrakturMaguntia",serif !important;text-transform:none !important;letter-spacing:.03em;font-size:clamp(18px,3vw,24px)}
+.bx-cta-hero{font-family:"Michroma",sans-serif !important;letter-spacing:.14em;font-size:clamp(13px,2.2vw,17px)}
