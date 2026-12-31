@@ -259,7 +259,7 @@ HERO_SKY = '''<svg class="sky" viewBox="0 0 1440 900" preserveAspectRatio="xMidY
       <circle class="st" style="animation-delay:1.1s" cx="1060" cy="150" r="1.1"/><circle class="st" style="animation-delay:3.4s" cx="780" cy="90" r="1"/>
       <circle class="st" style="animation-delay:2.6s" cx="170" cy="180" r="1"/><circle class="st" style="animation-delay:.4s" cx="1240" cy="260" r="1.2"/>
     </g>
-    <g transform="translate(1040,140) scale(1.6)">
+    <g class="wpos" transform="translate(1040,140) scale(1.6)">
       <g class="witch" fill="#d9d2ff" stroke="#d9d2ff" opacity=".85">
         <line x1="-38" y1="16" x2="40" y2="-4" stroke-width="3" stroke-linecap="round"/>
         <line x1="-38" y1="16" x2="-52" y2="8" stroke-width="2"/>

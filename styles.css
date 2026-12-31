@@ -171,6 +171,7 @@ html[lang="en"] .es{display:none!important}
 /* luna visible en móvil: el cielo se recorta centrado, la reubicamos */
 @media (max-width:700px){
   .sky .moong{transform:translate(815px,125px) scale(.58)}
+  .sky .wpos{transform:translate(720px,170px) scale(1.05)}
 }
 
 .brand-col{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-right:14px;flex:none}
