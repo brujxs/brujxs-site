@@ -476,8 +476,8 @@ def member(name, role_es, role_en, pic=None, links=()):
 
 manada = f'''<div class="page-head">
   <h1>{b("El equipo", "The team")}</h1>
-  <p class="lead">{b("Brujxs Collective es un colectivo de artistas y organizador de eventos de música electrónica en Morelos, Morelos. Lo integran talentos de la escena local: DJs, performers, arte y producción.",
-                     "Brujxs Collective is a artist collective and electronic music event organizer in Morelos, Morelos. Local scene talent: DJs, performers, art and production.")}</p>
+  <p class="lead">{b("Brujxs Collective es un colectivo de artistas y organizador de eventos de música electrónica en Morelos, México. Lo integran talentos de la escena local: DJs, performers, arte y producción.",
+                     "Brujxs Collective is a artist collective and electronic music event organizer in Morelos, Mexico. Local scene talent: DJs, performers, art and production.")}</p>
 </div>
 
 <section id="colectivo" style="padding-top:30px">
@@ -488,50 +488,50 @@ manada = f'''<div class="page-head">
               "m-pona.jpg", [("Instagram", "https://www.instagram.com/ponna.dj/"),
                              ("Linktree", "https://linktr.ee/pons6"),
                              ("YouTube", "https://youtu.be/9k8yLqQ2vUA")])}
-      {member("Lida", "DJ — tech house", "DJ — tech house", "m-lida.jpg")}
-      {member("MASH", "Mashaal · DJ — downtempo · dub · tribal house · ethnic fusion · científica", "Mashaal · DJ — downtempo · dub · tribal house · ethnic fusion · scientist", "m-mashaal.jpg",
-              (("Instagram", "https://www.instagram.com/darwish.luna.solar/"), ("Sohail Lab", "https://www.sohaillab.com")))}
       {member("Lexit", "DJ · productora — indie dance", "DJ · producer — indie dance",
               "m-lexit.jpg", [("Instagram", "https://www.instagram.com/dj_lexit/")])}
       {member("Daybo", "DJ · productor — techno", "DJ · producer — techno",
               "m-daybo.jpg", [("Instagram", "https://www.instagram.com/daybo.ofc/")])}
+      {member("Jacky", "DJ · productora & designer", "DJ · producer & designer", "m-jacky.jpg",
+              [("Instagram", "https://www.instagram.com/jacky_musicproducer/"), ("Linktree", "https://linktr.ee/Jacky_")])}
       {member("Arkaos", "DJ · promotor & booker — techno · minimal · dub · folktronica",
                               "DJ · promoter & booker — techno · minimal · dub · folktronica",
               "m-jose.jpg", [("Instagram", "https://www.instagram.com/josearkanos/"),
                              ("Mixcloud", "https://www.mixcloud.com/josearkaos/"),
                              ("Farias Lab", "https://lab-ribodesign-ccg-unam.netlify.app")])}
-      {member("Lorenzana", "Oscar · productor & audio",
-                               "Oscar · producer & audio",
-              "m-oscar.jpg", [("Instagram", "https://www.instagram.com/oxkarl/"),
-                     ("Altazor", "https://www.instagram.com/proyectoaltazor/")])}
-      {member("Raukko", "Jaime · DJ & VJ · artista visual", "Jaime · DJ & VJ · visual artist", "m-raukko.jpg",
-              [("Instagram", "https://www.instagram.com/raukko.mx/"), ("Personal", "https://www.instagram.com/jaimemunguia/")])}
-      {member("Fuentes", "Carlos · DJ", "Carlos · DJ", "m-fuentes.jpg",
-              [("Instagram", "https://www.instagram.com/charlieftes/")])}
-      {member("Jacky", "DJ · productora & designer", "DJ · producer & designer", "m-jacky.jpg",
-              [("Instagram", "https://www.instagram.com/jacky_musicproducer/"), ("Linktree", "https://linktr.ee/Jacky_")])}
-      {member("Hikuri", "DJ", "DJ", "m-hikuri.jpg", [("Instagram", "https://www.instagram.com/hikur_ik/"), ("Mixcloud", "https://www.mixcloud.com/Hikurik/")])}
-      {member("Cindie", "DJ Multi-Performer — funkie house · indie dance · tech house. Artista multifacética que combina DJ set con vocales en vivo. Interpretación de danza electrónica y show de fuego en compañía de su flama gemela DJ Psy-AN.", "DJ multi-performer — funkie house · indie dance · tech house. Multifaceted artist blending DJ sets with live vocals. Electronic dance performance and fire show alongside her twin flame DJ Psy-AN.", "m-cindy.jpg",
-              [("Instagram", "https://www.instagram.com/cindysfraz/")])}
       {member("Poison",
               "Lea · modelo, bailarina profesional y artista escénica — más de 20 años de experiencia en la danza y el movimiento. Combina la expresión artística, la estética visual y la presencia escénica para crear performances dinámicos que conectan el movimiento, la música y la emoción.",
               "Lea · model, professional dancer & performing artist — over 20 years of experience in dance and movement. She combines artistic expression, visual aesthetics and stage presence to create dynamic performances connecting movement, music and emotion.",
               "m-poison.jpg",
               [("Instagram", "https://www.instagram.com/lea.zehla/")])}
+      {member("Raukko", "Jaime · DJ & VJ · artista visual", "Jaime · DJ & VJ · visual artist", "m-raukko.jpg",
+              [("Instagram", "https://www.instagram.com/raukko.mx/"), ("Personal", "https://www.instagram.com/jaimemunguia/")])}
+      {member("Cindie", "DJ Multi-Performer — funkie house · indie dance · tech house. Artista multifacética que combina DJ set con vocales en vivo. Interpretación de danza electrónica y show de fuego en compañía de su flama gemela DJ Psy-AN.", "DJ multi-performer — funkie house · indie dance · tech house. Multifaceted artist blending DJ sets with live vocals. Electronic dance performance and fire show alongside her twin flame DJ Psy-AN.", "m-cindy.jpg",
+              [("Instagram", "https://www.instagram.com/cindysfraz/")])}
+      {member("Lorenzana", "Oscar · productor & audio",
+                               "Oscar · producer & audio",
+              "m-oscar.jpg", [("Instagram", "https://www.instagram.com/oxkarl/"),
+                     ("Altazor", "https://www.instagram.com/proyectoaltazor/")])}
+      {member("Lida", "DJ — tech house", "DJ — tech house", "m-lida.jpg")}
+      {member("Hikuri", "DJ", "DJ", "m-hikuri.jpg", [("Instagram", "https://www.instagram.com/hikur_ik/"), ("Mixcloud", "https://www.mixcloud.com/Hikurik/")])}
+      {member("MASH", "Mashaal · DJ — downtempo · dub · tribal house · ethnic fusion · científica", "Mashaal · DJ — downtempo · dub · tribal house · ethnic fusion · scientist", "m-mashaal.jpg",
+              (("Instagram", "https://www.instagram.com/darwish.luna.solar/"), ("Sohail Lab", "https://www.sohaillab.com")))}
+      {member("Fuentes", "Carlos · DJ", "Carlos · DJ", "m-fuentes.jpg",
+              [("Instagram", "https://www.instagram.com/charlieftes/")])}
       {member("Citlally", "Performer", "Performer", "m-citlali.jpg",
               [("Instagram", "https://www.instagram.com/villaloboscitlally/")])}
-      {member("Zhao", "Luis · performer & video mapping", "Luis · performer & video mapping", "m-zhao.jpg",
-              [("Instagram", "https://www.instagram.com/zhao_interactive/")])}
       {member("Bueno", "Performer · fuego & poi · DJ", "Performer · fire & poi · DJ",
               "m-bueno.jpg", [("Instagram", "https://www.instagram.com/bueno8888/")])}
       {member("Majo (nemal_huili)", "Bruja de las pociones y preparados · producción, venue & comida", "Witch of potions & brews · production, venue & food", "m-majo.jpg",
               [("Instagram", "https://www.instagram.com/nemal_huili/")])}
-      {member("Daniel Quesada", "Arquitecto de la fiesta · estructuras para los eventos", "Party architect · structures for the events", "m-daniel.jpg",
-              (("Instagram", "https://www.instagram.com/daniel.q.l_/"), ("Doma Taller", "https://domataller.com.mx")))}
+      {member("Zhao", "Luis · performer & video mapping", "Luis · performer & video mapping", "m-zhao.jpg",
+              [("Instagram", "https://www.instagram.com/zhao_interactive/")])}
+      {member("Emix", "DJ — techno experimental · deep house", "DJ — experimental techno · deep house", "m-emix.jpg")}
       {member("Erin", "Desarrollo digital y arte UV — construye a Brujxs en la pantalla durante el día y, al caer la noche, raya la piel con tinta y trazos que cobran vida en la oscuridad · Arte en línea 👾",
                        "Digital development & UV art — builds Brujxs on screen by day and, when night falls, paints skin with ink and strokes that come alive in the dark · Art online 👾", "m-erin.jpg")}
-      {member("Emix", "DJ — techno experimental · deep house", "DJ — experimental techno · deep house", "m-emix.jpg")}
       {member("Zagal", "DJ — minimal techno · deep techno", "DJ — minimal techno · deep techno", "m-zagal.jpg")}
+      {member("Daniel Quesada", "Arquitecto de la fiesta · estructuras para los eventos", "Party architect · structures for the events", "m-daniel.jpg",
+              (("Instagram", "https://www.instagram.com/daniel.q.l_/"), ("Doma Taller", "https://domataller.com.mx")))}
     </ul>
     <p class="lead" style="margin-top:26px;font-size:13px">{b("Dancers & performers: Zhao, Bueno, Poison, Cindie, Citlali. Géneros provisionales — cada quien corrige el suyo; faltan fotos y links de Instagram y música de varios.",
        "Dancers & performers: Zhao, Bueno, Poison, Cindie, Citlali. Genres are provisional — everyone corrects their own; several photos and Instagram/music links still missing.")}</p>
