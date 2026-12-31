@@ -505,7 +505,7 @@ manada = f'''<div class="page-head">
               "m-poison.jpg",
               [("Instagram", "https://www.instagram.com/lea.zehla/")])}
       {member("Raukko", "Jaime · DJ & VJ · artista visual", "Jaime · DJ & VJ · visual artist", "m-raukko.jpg",
-              [("Instagram", "https://www.instagram.com/raukko.mx/"), ("Personal", "https://www.instagram.com/jaimemunguia/")])}
+              [("Instagram", "https://www.instagram.com/raukko.mx/"), ("SoundCloud", "https://soundcloud.com/raukkomx"), ("Personal", "https://www.instagram.com/jaimemunguia/")])}
       {member("Cindie", "DJ Multi-Performer — funkie house · indie dance · tech house. Artista multifacética que combina DJ set con vocales en vivo. Interpretación de danza electrónica y show de fuego en compañía de su flama gemela DJ Psy-AN.", "DJ multi-performer — funkie house · indie dance · tech house. Multifaceted artist blending DJ sets with live vocals. Electronic dance performance and fire show alongside her twin flame DJ Psy-AN.", "m-cindy.jpg",
               [("Instagram", "https://www.instagram.com/cindysfraz/")])}
       {member("Lorenzana", "Oscar · productor & audio",
@@ -656,6 +656,10 @@ radio = f'''<div class="page-head">
         <p style="color:var(--dim);font-size:14px;margin:0 0 14px">{b("El programa de Ponna sobre la escena electrónica nacional e internacional — en radiotonico.com y iVoox.",
            "Ponna's show on the national and international electronic scene — on radiotonico.com and iVoox.")}</p>
         <a class="col-cta" href="https://go.ivoox.com/sq/2115433">{b("Escuchar en iVoox","Listen on iVoox")}</a>
+      </div>
+      <div class="radio-card">
+        <h3>Raukko <span>— Demon Fire on Aries Vol. 1 · SoundCloud</span></h3>
+        <iframe class="sc" title="Raukko — Demon Fire on Aries Vol. 1" loading="lazy" src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fraukkomx%2Fdemon-fire-on-aries-vol1&color=%239887ef&auto_play=false&hide_related=true&show_comments=false&visual=false"></iframe>
       </div>
     </div>
 
