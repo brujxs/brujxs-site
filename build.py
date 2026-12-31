@@ -277,8 +277,8 @@ landing = f'''<header class="hero">
   {HERO_SKY}
   <canvas id="aq" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none" aria-hidden="true"></canvas>
   <div class="hero-in">
-    <p class="kicker">{b("Colectivo de artistas y música electrónica — Cuernavaca · Tepoztlán · México",
-                         "artist collective & electronic music — Cuernavaca · Tepoztlán · Mexico")}</p>
+    <p class="kicker">{b("Colectivo de artistas y música electrónica — Morelos · México",
+                         "artist collective & electronic music — Morelos · Mexico")}</p>
     <h1 class="logo-h"><img src="logo.png" alt="BRUJXS COLLECTIVE" width="2170" height="725"></h1>
     <p class="tagline">Rituals for a new generation</p>
     <div class="next-strip">
