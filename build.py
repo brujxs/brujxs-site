@@ -251,9 +251,7 @@ HERO_SKY = '''<svg class="sky" viewBox="0 0 1440 900" preserveAspectRatio="xMidY
       <circle class="st" style="animation-delay:1.1s" cx="1060" cy="150" r="1.1"/><circle class="st" style="animation-delay:3.4s" cx="780" cy="90" r="1"/>
       <circle class="st" style="animation-delay:2.6s" cx="170" cy="180" r="1"/><circle class="st" style="animation-delay:.4s" cx="1240" cy="260" r="1.2"/>
     </g>
-    <g class="moong" transform="translate(1080,250)">
-      <circle r="185" fill="#e24d8b" opacity=".05"/>
-      <circle r="148" fill="#e24d8b" opacity=".07"/>
+    <g class="moong" transform="translate(720,230)">
       <image href="emblema.png" x="-165" y="-165" width="330" height="330"/>
     </g>
     <ellipse cx="400" cy="760" rx="480" ry="60" fill="#9887ef" opacity=".06"/>
