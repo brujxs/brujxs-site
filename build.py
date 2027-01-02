@@ -518,7 +518,7 @@ manada = f'''<div class="page-head">
       {member("Raukko", "Jaime · DJ & VJ · artista visual", "Jaime · DJ & VJ · visual artist", "m-raukko.jpg",
               [("Instagram", "https://www.instagram.com/raukko.mx/"), ("SoundCloud", "https://soundcloud.com/raukkomx"), ("Personal", "https://www.instagram.com/jaimemunguia/")])}
       {member("Cindie", "DJ Multi-Performer — funkie house · indie dance · tech house. Artista multifacética que combina DJ set con vocales en vivo. Interpretación de danza electrónica y show de fuego en compañía de su flama gemela DJ Psy-AN.", "DJ multi-performer — funkie house · indie dance · tech house. Multifaceted artist blending DJ sets with live vocals. Electronic dance performance and fire show alongside her twin flame DJ Psy-AN.", "m-cindy.jpg",
-              [("Instagram", "https://www.instagram.com/cindysfraz/")])}
+              [("Instagram", "https://www.instagram.com/cindysfraz/"), ("DJ Psy-AN", "https://www.instagram.com/djpsyan/")])}
       {member("Lorenzana", "Oscar · productor & audio",
                                "Oscar · producer & audio",
               "m-oscar.jpg", [("Instagram", "https://www.instagram.com/oxkarl/"),
@@ -531,8 +531,8 @@ manada = f'''<div class="page-head">
               [("Instagram", "https://www.instagram.com/charlieftes/")])}
       {member("Citlally", "Performer", "Performer", "m-citlali.jpg",
               [("Instagram", "https://www.instagram.com/villaloboscitlally/")])}
-      {member("Bueno", "Performer · fuego & poi · DJ", "Performer · fire & poi · DJ",
-              "m-bueno.jpg", [("Instagram", "https://www.instagram.com/bueno8888/")])}
+      {member("DJ Psy-AN", "Performer · fuego & poi · DJ — flama gemela de Cindie", "Performer · fire & poi · DJ — Cindie's twin flame",
+              "m-bueno.jpg", [("Instagram", "https://www.instagram.com/djpsyan/"), ("Cindie", "https://www.instagram.com/cindysfraz/")])}
       {member("Majo (nemal_huili)", "Bruja de las pociones y preparados · producción, venue & comida", "Witch of potions & brews · production, venue & food", "m-majo.jpg",
               [("Instagram", "https://www.instagram.com/nemal_huili/")])}
       {member("Zhao", "Luis · performer & video mapping", "Luis · performer & video mapping", "m-zhao.jpg",
