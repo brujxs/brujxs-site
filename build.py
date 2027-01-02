@@ -227,6 +227,9 @@ def page(fname, title_es, title_en, desc, body):
 {BRUJO_JSONLD if fname in ("inicio.html", "boletos.html", "brujo.html") else ""}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Space+Grotesk:wght@400;500;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
 <script>
 document.documentElement.lang = localStorage.getItem('bx-lang') || 'es';
@@ -538,11 +541,9 @@ manada = f'''<div class="page-head">
       {member("Erin", "Desarrollo digital y arte UV — construye a Brujxs en la pantalla durante el día y, al caer la noche, raya la piel con tinta y trazos que cobran vida en la oscuridad · Arte en línea 👾",
                        "Digital development & UV art — builds Brujxs on screen by day and, when night falls, paints skin with ink and strokes that come alive in the dark · Art online 👾", "m-erin.jpg")}
       {member("Zagal", "DJ — minimal techno · deep techno", "DJ — minimal techno · deep techno", "m-zagal.jpg")}
-      {member("Daniel Quesada", "Arquitecto de la fiesta · estructuras para los eventos", "Party architect · structures for the events", "m-daniel.jpg",
+      {member("Space Boy", "Daniel · arquitecto de la fiesta · instalaciones · fotografía", "Daniel · party architect · installations · photography", "m-daniel.jpg",
               (("Instagram", "https://www.instagram.com/daniel.q.l_/"), ("Doma Taller", "https://domataller.com.mx")))}
     </ul>
-    <p class="lead" style="margin-top:26px;font-size:13px">{b("Dancers & performers: Zhao, Bueno, Poison, Cindie, Citlali. Géneros provisionales — cada quien corrige el suyo; faltan fotos y links de Instagram y música de varios.",
-       "Dancers & performers: Zhao, Bueno, Poison, Cindie, Citlali. Genres are provisional — everyone corrects their own; several photos and Instagram/music links still missing.")}</p>
   </div>
 </section>'''
 
@@ -965,6 +966,9 @@ SHELL = f"""<!DOCTYPE html>
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 {ORG_JSONLD}
 {EVENT_JSONLD}
 <style>
